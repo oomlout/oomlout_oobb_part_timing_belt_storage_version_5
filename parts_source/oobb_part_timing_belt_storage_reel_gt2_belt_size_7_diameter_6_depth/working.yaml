@@ -1,0 +1,44 @@
+belt_size: gt2
+depth: 6
+diameter: 7
+oobb_details:
+  belt_size: gt2
+  depth: 6
+  diameter: 7
+  height: 1
+  oobb_details:
+    depth: 6
+    height: 1
+    oobb_name: storage_reel
+    oobb_type: storage_reel
+    run_scad: true
+    run_solidcraft: working_scad
+    width: 1
+  oobb_name: storage_reel
+  oobb_type: storage_reel
+  run_scad: true
+  run_solidcraft: working_scad
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: timing_belt
+  taxonomy_4: storage_reel
+  taxonomy_5: gt2_belt_size
+  taxonomy_6: 7_diameter
+  taxonomy_7: 6_depth
+  width: 1
+oobb_type: storage_reel
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: timing_belt
+taxonomy_4: storage_reel
+taxonomy_5: gt2_belt_size
+taxonomy_6: 7_diameter
+taxonomy_7: 6_depth
+taxonomy_8: ''
+taxonomy_9: ''

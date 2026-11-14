@@ -1,0 +1,348 @@
+<!-- oobb-presentation:start -->
+# Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth
+
+AI-generated images and instructions. Errors possible.
+
+## Summary
+
+Parametric storage reels for timing belts, organised by belt size, reel diameter and depth. Previews use the native SolidCraft production geometry; the older OpenSCAD meshes are retained for comparison.
+
+This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+
+![CAD preview](3dpr_presentation.png)
+
+## Details
+
+**Full OOMP ID:** `oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth`
+
+[Part folder](./) · [OOBB navigation](../../navigation_oobb/)
+
+| Field | Value |
+| --- | --- |
+| Belt Size | gt2 |
+| Depth | 6 |
+| Diameter | 9 |
+| Height | 1 |
+| Oobb Name | storage_reel |
+| Oobb Type | storage_reel |
+| Taxonomy 1 | oobb |
+| Taxonomy 2 | part |
+| Taxonomy 3 | timing_belt |
+| Taxonomy 4 | storage_reel |
+| Taxonomy 5 | gt2_belt_size |
+| Taxonomy 6 | 9_diameter |
+| Taxonomy 7 | 6_depth |
+| Width | 1 |
+| Taxonomy | oobb / part / timing_belt / storage_reel / gt2_belt_size / 9_diameter / 6_depth |
+
+<details>
+<summary>Full part details: all working.yaml fields</summary>
+
+```yaml
+belt_size: gt2
+bip_39_2_word_array:
+- excite
+- trumpet
+bip_39_2_word_no_space: excitetrumpet
+bip_39_2_word_space: excite trumpet
+bip_39_2_word_underscore: excite_trumpet
+bip_39_3_word_array:
+- excite
+- trumpet
+- jungle
+bip_39_3_word_no_space: excitetrumpetjungle
+bip_39_3_word_space: excite trumpet jungle
+bip_39_3_word_underscore: excite_trumpet_jungle
+bip_39_full_array:
+- excite
+- trumpet
+- jungle
+- room
+- erode
+- mix
+- acid
+- clay
+- resource
+- beach
+- slim
+- catalog
+bip_39_full_no_space: excitetrumpetjungleroomerodemixacidclayresourcebeachslimcatalog
+bip_39_full_space: excite trumpet jungle room erode mix acid clay resource beach slim
+  catalog
+bip_39_full_underscore: excite_trumpet_jungle_room_erode_mix_acid_clay_resource_beach_slim_catalog
+depth: 6
+diameter: 9
+directory: parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+id: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+id_no_class: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+id_no_size: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+id_no_type: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+id_oobb: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+kwargs:
+  belt_size: gt2
+  depth: 6
+  diameter: 9
+  filter: ''
+  generate_stl: false
+  height: 1
+  modes:
+  - 3dpr
+  navigation: false
+  oobb_details:
+    depth: 6
+    height: 1
+    oobb_name: storage_reel
+    oobb_type: storage_reel
+    run_scad: true
+    run_solidcraft: working_scad
+    width: 1
+  oobb_name: storage_reel
+  oomp_mode: project
+  oomp_run: false
+  overwrite: true
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: timing_belt
+  taxonomy_4: storage_reel
+  taxonomy_5: gt2_belt_size
+  taxonomy_6: 9_diameter
+  taxonomy_7: 6_depth
+  typ: fast
+  width: 1
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+md5: 4edd31e45df4c91c007951b7826f2f11
+md5_10: 4edd31e45d
+md5_10_upper: 4EDD31E45D
+md5_5: 4edd3
+md5_5_upper: 4EDD3
+md5_6: 4edd31
+md5_6_alpha: 32rzl
+md5_6_alpha_upper: 32RZL
+md5_6_upper: 4EDD31
+name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth
+name_no_class: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth
+name_no_size: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth
+name_no_type: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth
+name_proper: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth
+name_space: oobb part timing belt storage reel gt2 belt size 9 diameter 6 depth
+name_upper: OOBB PART TIMING BELT STORAGE REEL GT2 BELT SIZE 9 DIAMETER 6 DEPTH
+oobb_details:
+  belt_size: gt2
+  depth: 6
+  diameter: 9
+  height: 1
+  oobb_details:
+    depth: 6
+    height: 1
+    oobb_name: storage_reel
+    oobb_type: storage_reel
+    run_scad: true
+    run_solidcraft: working_scad
+    width: 1
+  oobb_name: storage_reel
+  oobb_type: storage_reel
+  run_scad: true
+  run_solidcraft: working_scad
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: timing_belt
+  taxonomy_4: storage_reel
+  taxonomy_5: gt2_belt_size
+  taxonomy_6: 9_diameter
+  taxonomy_7: 6_depth
+  width: 1
+oobb_name: storage_reel
+oobb_type: storage_reel
+oomlout_ai_roboclick_1:
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      belt_size: gt2
+      depth: 6
+      diameter: 9
+      directory: parts\oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+      name: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+      name_proper: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth
+      name_space: oobb part timing belt storage reel gt2 belt size 9 diameter 6 depth
+      name_upper: OOBB PART TIMING BELT STORAGE REEL GT2 BELT SIZE 9 DIAMETER 6 DEPTH
+      oobb_details:
+        belt_size: gt2
+        depth: 6
+        diameter: 9
+        height: 1
+        oobb_details:
+          depth: 6
+          height: 1
+          oobb_name: storage_reel
+          oobb_type: storage_reel
+          run_scad: true
+          run_solidcraft: working_scad
+          width: 1
+        oobb_name: storage_reel
+        oobb_type: storage_reel
+        run_scad: true
+        run_solidcraft: working_scad
+        taxonomy_1: oobb
+        taxonomy_2: part
+        taxonomy_3: timing_belt
+        taxonomy_4: storage_reel
+        taxonomy_5: gt2_belt_size
+        taxonomy_6: 9_diameter
+        taxonomy_7: 6_depth
+        width: 1
+      oobb_type: storage_reel
+      taxonomy_1: oobb
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: part
+      taxonomy_3: timing_belt
+      taxonomy_4: storage_reel
+      taxonomy_5: gt2_belt_size
+      taxonomy_6: 9_diameter
+      taxonomy_7: 6_depth
+      taxonomy_8: ''
+      taxonomy_9: ''
+      url_chat: ''
+    dict_data_files: {}
+    dict_data_files_exists: {}
+    file_output: label_oomp.svg
+    file_template: C:\gh\oomlout_oobb_part_timing_belt_storage_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    search_and_replace: []
+  file_test: label_oomp.pdf
+  retries_until_complete: 0
+oomp_key: oomp_oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+project_name: C:\gh\oomlout_oobb_part_timing_belt_storage_version_5
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: timing_belt
+taxonomy_3_capital: Timing Belt
+taxonomy_3_first_letter: t
+taxonomy_3_first_letter_upper: T
+taxonomy_3_length_1: t
+taxonomy_3_length_2: ti
+taxonomy_3_length_3: tim
+taxonomy_3_length_4: timi
+taxonomy_3_length_5: timin
+taxonomy_3_upper: TIMING_BELT
+taxonomy_3_upper_length_1: T
+taxonomy_3_upper_length_2: TI
+taxonomy_3_upper_length_3: TIM
+taxonomy_3_upper_length_4: TIMI
+taxonomy_3_upper_length_5: TIMIN
+taxonomy_4: storage_reel
+taxonomy_4_capital: Storage Reel
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: st
+taxonomy_4_length_3: sto
+taxonomy_4_length_4: stor
+taxonomy_4_length_5: stora
+taxonomy_4_upper: STORAGE_REEL
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: ST
+taxonomy_4_upper_length_3: STO
+taxonomy_4_upper_length_4: STOR
+taxonomy_4_upper_length_5: STORA
+taxonomy_5: gt2_belt_size
+taxonomy_5_capital: Gt2 Belt Size
+taxonomy_5_first_letter: g
+taxonomy_5_first_letter_upper: G
+taxonomy_5_length_1: g
+taxonomy_5_length_2: gt
+taxonomy_5_length_3: gt2
+taxonomy_5_length_4: gt2_
+taxonomy_5_length_5: gt2_b
+taxonomy_5_upper: GT2_BELT_SIZE
+taxonomy_5_upper_length_1: G
+taxonomy_5_upper_length_2: GT
+taxonomy_5_upper_length_3: GT2
+taxonomy_5_upper_length_4: GT2_
+taxonomy_5_upper_length_5: GT2_B
+taxonomy_6: 9_diameter
+taxonomy_6_capital: 9 Diameter
+taxonomy_6_first_letter: '9'
+taxonomy_6_first_letter_upper: '9'
+taxonomy_6_length_1: '9'
+taxonomy_6_length_2: '9_'
+taxonomy_6_length_3: 9_d
+taxonomy_6_length_4: 9_di
+taxonomy_6_length_5: 9_dia
+taxonomy_6_upper: 9_DIAMETER
+taxonomy_6_upper_length_1: '9'
+taxonomy_6_upper_length_2: '9_'
+taxonomy_6_upper_length_3: 9_D
+taxonomy_6_upper_length_4: 9_DI
+taxonomy_6_upper_length_5: 9_DIA
+taxonomy_7: 6_depth
+taxonomy_7_capital: 6 Depth
+taxonomy_7_first_letter: '6'
+taxonomy_7_first_letter_upper: '6'
+taxonomy_7_length_1: '6'
+taxonomy_7_length_2: '6_'
+taxonomy_7_length_3: 6_d
+taxonomy_7_length_4: 6_de
+taxonomy_7_length_5: 6_dep
+taxonomy_7_upper: 6_DEPTH
+taxonomy_7_upper_length_1: '6'
+taxonomy_7_upper_length_2: '6_'
+taxonomy_7_upper_length_3: 6_D
+taxonomy_7_upper_length_4: 6_DE
+taxonomy_7_upper_length_5: 6_DEP
+taxonomy_8: ''
+taxonomy_9: ''
+url_chat: ''
+```
+
+</details>
+
+## Parts
+
+Choose a storage reel matching the belt specification. The belt itself is separate from the printed reel.
+
+## Assembly
+
+Print the selected reel and use the belt-size metadata to check suitability. The preview shows the actual reel geometry. Use the print-adjusted SolidCraft variant for the native build shown in the preview.
+<!-- oobb-presentation:end -->

@@ -1,0 +1,11 @@
+{
+  "title": "OOBB timing-belt storage",
+  "summary": "Parametric storage reels for timing belts, organised by belt size, reel diameter and depth. Previews use the native SolidCraft production geometry; the older OpenSCAD meshes are retained for comparison.",
+  "parts": "Choose a storage reel matching the belt specification. The belt itself is separate from the printed reel.",
+  "assembly": "Print the selected reel and use the belt-size metadata to check suitability. The preview shows the actual reel geometry. Use the print-adjusted SolidCraft variant for the native build shown in the preview.",
+  "modes": [
+    "3dpr"
+  ],
+  "native_primary": true,
+  "native_recipe": "working_scad"
+}

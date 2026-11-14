@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "renders": [
+    {
+      "id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/3dpr_solidcraft.stl",
+      "source_sha256": "3c01cfc2bda7a65b8c47b43dbb1883e00cb03d112ef1696f1b0fe9722bdf01c2",
+      "image": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        344.0,
+        163.996,
+        4.5
+      ],
+      "key": "b463b981a7dfffd1f3bca6e4",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Storage Reel Gt2 Belt Size 11 Diameter 6 Depth \u2014 Print layout",
+      "image_sha256": "a4612eecb66323df67dcf84dd2458dae3580e94cdf5894123a8b7b10d0817d00"
+    },
+    {
+      "id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/true_solidcraft.stl",
+      "source_sha256": "fbafe0aa151aabe5d7212ea3db2dd57af14a4fdb958c2bc6c3a745aa11bda286",
+      "image": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/true_presentation.png",
+      "dimensions_mm": [
+        344.0,
+        164.0,
+        4.5
+      ],
+      "key": "bb67d4c6dd89f4904ba80455",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Storage Reel Gt2 Belt Size 11 Diameter 6 Depth \u2014 Nominal / assembly",
+      "image_sha256": "3c49fd21eb43e3edd32387cd6f64c12457413a08a459d98370161f0e37cbe109"
+    },
+    {
+      "id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/3dpr_solidcraft.stl",
+      "source_sha256": "0354891420fe6a3f13a13711136e83ac0e6ec6670fef34425fe4d44d4c1ae012",
+      "image": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        194.0,
+        89.0,
+        4.5
+      ],
+      "key": "ebfce3c9459d1bd7ec75ec90",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Storage Reel Gt2 Belt Size 6 Diameter 6 Depth \u2014 Print layout",
+      "image_sha256": "3453124e93a68c3e6e877a8fa270b613547de016d7516f649f3640344273d0aa"
+    },
+    {
+      "id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/true_solidcraft.stl",
+      "source_sha256": "4ce73fc57651b033fdc4c2ecbe9c649c40b6830a971f15edd49e6d6b12011788",
+      "image": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/true_presentation.png",
+      "dimensions_mm": [
+        194.0,
+        89.0,
+        4.5
+      ],
+      "key": "9c02731d0d3262cffe85c55a",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Storage Reel Gt2 Belt Size 6 Diameter 6 Depth \u2014 Nominal / assembly",
+      "image_sha256": "fdaceac0ec5fd076a1181e4d0ddf1dec84e7b5ee7faafde8148a998f5423b9c4"
+    },
+    {
+      "id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr_solidcraft.stl",
+      "source_sha256": "65506542e12ae7a664bed1053edab7fd097044e3e8478247133597be28243385",
+      "image": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        224.0,
+        104.0,
+        4.5
+      ],
+      "key": "1eb907be3e4a87cd5370a79e",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth \u2014 Print layout",
+      "image_sha256": "5ce14b01ac20b9b090e81b26d2c21922555a71b4a88a413c3205f38fded3d65f"
+    },
+    {
+      "id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/true_solidcraft.stl",
+      "source_sha256": "026a6ad4b6912790ddfa07eac8124a8bd35aed61b88730d7c16aaf3d0719223c",
+      "image": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/true_presentation.png",
+      "dimensions_mm": [
+        224.0,
+        104.0,
+        4.5
+      ],
+      "key": "1d2f59627b68fa31dde05a32",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth \u2014 Nominal / assembly",
+      "image_sha256": "91868720fcf76f9647a1c963b8f893cfa1fd7db68425c475c63bb72a6dda9445"
+    },
+    {
+      "id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/3dpr_solidcraft.stl",
+      "source_sha256": "450bfa8b7c2c291ec6d7f4ad2eba4140f537fdba3001ad8448f97e70a1833c3e",
+      "image": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/3dpr_presentation.png",
+      "dimensions_mm": [
+        284.0,
+        134.0,
+        4.5
+      ],
+      "key": "cce78224ccd4c78a529857c0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth \u2014 Print layout",
+      "image_sha256": "842d68e69aca210435795c5c17ab83eec1853bec71fe45beeec372dcc0a7dd7b"
+    },
+    {
+      "id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth",
+      "variant": "true",
+      "source": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/true_solidcraft.stl",
+      "source_sha256": "be68113013a5a9ae795dc6ee4937315b52e6271336a37c7edf917b60c85514f9",
+      "image": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/true_presentation.png",
+      "dimensions_mm": [
+        284.0,
+        134.0,
+        4.5
+      ],
+      "key": "f732034ef6ac7ccce74fa7c6",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth \u2014 Nominal / assembly",
+      "image_sha256": "e68255198b00c87357f4de38fe37cd9f8ebd8ca8a9a89cecd57da6f2d6ffa571"
+    }
+  ]
+}

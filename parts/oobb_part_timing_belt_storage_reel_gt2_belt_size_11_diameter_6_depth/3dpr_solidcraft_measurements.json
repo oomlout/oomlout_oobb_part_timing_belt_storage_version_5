@@ -1,0 +1,51 @@
+{
+  "stl_export": {
+    "method": "native_step_meshed",
+    "native_mesh": {
+      "watertight": false,
+      "winding_consistent": true,
+      "positive_volume": false,
+      "triangles": 49335,
+      "solid_count": 2,
+      "bounds_mm": [
+        [
+          -82.0,
+          -82.0,
+          -4.5
+        ],
+        [
+          262.0,
+          82.0,
+          2.1351367024511226e-15
+        ]
+      ],
+      "volume_mm3": 59275.86765432121
+    },
+    "final_mesh": {
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "triangles": 378656,
+      "solid_count": 2,
+      "bounds_mm": [
+        [
+          -82.0,
+          -81.99806213378906,
+          -4.5
+        ],
+        [
+          262.0,
+          81.99806213378906,
+          2.138907481374062e-15
+        ]
+      ],
+      "volume_mm3": 59060.9380315184
+    },
+    "source_step": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\dec6fca7de97\\generated.step",
+    "source_step_sha256": "784bd8108e642c185fed1947024567426b298e2f10b43198ef7a4cfd4734ec5d",
+    "native_stl_evidence": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\dec6fca7de97\\generated.native.stl",
+    "linear_deflection_mm": 0.01,
+    "angular_deflection_radians": 0.1,
+    "volume_error_mm3": 1.900706656233524
+  }
+}
