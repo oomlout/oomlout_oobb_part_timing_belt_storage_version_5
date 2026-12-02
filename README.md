@@ -5,11 +5,13 @@ AI-generated images and instructions. Errors possible.
 
 ## Summary
 
-Parametric storage reels for timing belts, organised by belt size, reel diameter and depth. Previews use the native SolidCraft production geometry; the older OpenSCAD meshes are retained for comparison.
+3D-printable two-piece storage reels for timing belts, organised by belt size and reel diameter. The native SolidCraft files provide the print geometry; earlier OpenSCAD meshes are retained for comparison.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+Built with the [OOBB version 5 system and library](https://github.com/oomlout/oomlout_oobb_version_5).
 
-![Example CAD preview](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/3dpr_presentation.png)
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
+
+[![Example CAD preview](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/3dpr_presentation.png)](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/)
 
 [Example part](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/)
 
@@ -23,9 +25,13 @@ Each part has one canonical folder, its full OOMP ID and complete metadata. Navi
 
 ## Parts
 
-Choose a storage reel matching the belt specification. The belt itself is separate from the printed reel.
+Each reel has two matching printed halves. Choose a reel diameter for the belt; the belt is separate.
+
+## 3D Print
+
+The combined editable printer projects are in [`output/main/`](output/main/), with the [readable plate index](output/main/README.md). Each reel has its own 3MF and plate description in its part folder.
 
 ## Assembly
 
-Print the selected reel and use the belt-size metadata to check suitability. The preview shows the actual reel geometry. Use the print-adjusted SolidCraft variant for the native build shown in the preview.
+Print both halves in their supplied orientation and align the matching centre features. Check the belt fit and fastener clearances before use; the source does not specify a finished fastener selection.
 <!-- oobb-presentation:end -->

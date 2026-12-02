@@ -32,15 +32,15 @@ with older navigation callers and generates only text.
 
 ## Documentation contract
 
-Root READMEs contain Summary, Details, Parts and Assembly, one example and a link
+Root READMEs contain Summary, Details, Parts, 3D Print and Assembly, one example and a link
 to the first branching discovery category. They do not enumerate every part or
 file. Every part page includes the full OOMP ID, complete YAML details, a preview
 where printable geometry exists, and links to folders. Purchased hardware is labelled
 explicitly and gets no invented mesh. Existing project instructions are retained in
 `PROJECT_GUIDE.md` when present. Text outside generation markers is preserved.
 
-Navigation categories contain README files; terminal records contain README.md and
-oomp_id.txt only. Final selection links go directly to the canonical part folder.
+Navigation categories contain README files; printable terminal records contain README.md,
+oomp_id.txt and a byte-identical copy of the canonical native STL. Final selection links go directly to the canonical part folder.
 The generator refuses to silently remove legacy copied assets: archive those first.
 
 ## Rendering and validation
@@ -68,3 +68,21 @@ independent full clone before expiring old local reflogs or collecting objects.
 Do not claim GitHub server storage is reclaimed simply because its branch changed.
 
 [Refresh record](MAINTENANCE.md)
+
+## Editable P1S printer files
+
+Install the printer-project dependencies with
+`python -m pip install -r components/print_profiles/requirements.txt`.
+After producing the STL files, run `python working_3mf.py --slice`, then run
+`python catalogue.py docs` and `python catalogue.py verify`.
+
+The repository collection is under `output/main/` and individual designs are
+beside the canonical STL at `parts/<full-part-id>/`. Each directory has a `plates.yaml` with
+the source STL hashes, named plates and Bambu Studio results. Every reel has two individually
+selectable halves. Larger reels use two plates; print every plate for a complete reel.
+The native STL bed is at Z = −4.5 mm, so the print writer translates both halves up
+without changing their production orientations. Open the numbered
+3MF that contains the desired plate in Bambu Studio. The normal catalogue build
+regenerates the printer files after mesh export.
+
+[Shared OOBB workflow](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/AGENTS.md)

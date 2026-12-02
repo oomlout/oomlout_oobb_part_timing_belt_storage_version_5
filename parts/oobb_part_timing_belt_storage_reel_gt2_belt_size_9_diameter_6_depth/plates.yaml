@@ -1,0 +1,78 @@
+project: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 2
+files:
+- file: working.3mf
+  sha256: 42c41eb9202419bcd6d22c4c7af1fde802eaa2ac44ddb569052b67172512ad0f
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth — plate
+      1 of 2
+    source_stls:
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 450bfa8b7c2c291ec6d7f4ad2eba4140f537fdba3001ad8448f97e70a1833c3e
+    objects:
+    - name: Reel half 1
+      filament: 1
+    printed_pieces: 1
+    notes: Print both reel halves in the supplied orientation. Print every plate for
+      one complete reel.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
+    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth — plate
+      2 of 2
+    source_stls:
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/3dpr_solidcraft.stl
+    source_sha256:
+    - 450bfa8b7c2c291ec6d7f4ad2eba4140f537fdba3001ad8448f97e70a1833c3e
+    objects:
+    - name: Reel half 2
+      filament: 1
+    printed_pieces: 1
+    notes: Print both reel halves in the supplied orientation. Print every plate for
+      one complete reel.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 42c41eb9202419bcd6d22c4c7af1fde802eaa2ac44ddb569052b67172512ad0f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1701794
+    warnings: ''
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2441692
+    warnings: ''

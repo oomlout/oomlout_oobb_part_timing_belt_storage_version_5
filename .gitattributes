@@ -23,3 +23,7 @@
 /working_solidcraft.py -whitespace
 /source_file/** -whitespace
 *.md whitespace=cr-at-eol,-blank-at-eol
+
+# Editable printer projects and printable documents are binary archives.
+*.3mf -text
+*.pdf -text

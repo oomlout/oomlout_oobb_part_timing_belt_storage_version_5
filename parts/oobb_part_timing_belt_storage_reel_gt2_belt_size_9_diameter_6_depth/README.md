@@ -5,11 +5,11 @@ AI-generated images and instructions. Errors possible.
 
 ## Summary
 
-Parametric storage reels for timing belts, organised by belt size, reel diameter and depth. Previews use the native SolidCraft production geometry; the older OpenSCAD meshes are retained for comparison.
+3D-printable two-piece storage reels for timing belts, organised by belt size and reel diameter. The native SolidCraft files provide the print geometry; earlier OpenSCAD meshes are retained for comparison.
 
-This is an entirely AI-generated coding project. The generated outputs are included and usually work, but the main purpose of publishing it is to give others a starting point for modifying the project with their own AI tools.
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-![CAD preview](3dpr_presentation.png)
+[![CAD preview](3dpr_presentation.png)](./)
 
 ## Details
 
@@ -340,9 +340,22 @@ url_chat: ''
 
 ## Parts
 
-Choose a storage reel matching the belt specification. The belt itself is separate from the printed reel.
+Each reel has two matching printed halves. Choose a reel diameter for the belt; the belt is separate.
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth — plate 1 of 2 | 1 | Print both reel halves in the supplied orientation. Print every plate for one complete reel. |
+| 2 | Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth — plate 2 of 2 | 1 | Print both reel halves in the supplied orientation. Print every plate for one complete reel. |
+
+[Plate details (YAML)](plates.yaml)
 
 ## Assembly
 
-Print the selected reel and use the belt-size metadata to check suitability. The preview shows the actual reel geometry. Use the print-adjusted SolidCraft variant for the native build shown in the preview.
+Print both halves in their supplied orientation and align the matching centre features. Check the belt fit and fastener clearances before use; the source does not specify a finished fastener selection.
 <!-- oobb-presentation:end -->
