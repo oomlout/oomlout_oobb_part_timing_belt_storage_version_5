@@ -4,38 +4,34 @@ max_plates_per_file: 9
 total_plates: 2
 files:
 - file: working.3mf
-  sha256: 7bb99474f2c502271529d1ae4bf38d8bf3ab0cc71414d559cd995c70cc53b2ca
+  sha256: 74376d19f7291451ce7efc031d4a51e90fb7098629780e369bea9bcec7356a80
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth
-    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 11 Diameter 6 Depth — plate
-      1 of 2
+    name: GT2 storage reel, 164 mm — plate 1 of 2
     source_stls:
-    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/3dpr_solidcraft.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/part_1/3dpr.stl
     source_sha256:
-    - 3c01cfc2bda7a65b8c47b43dbb1883e00cb03d112ef1696f1b0fe9722bdf01c2
+    - 92d5aa0772cde8038c16c59f7355c998ab83a5627c12cbf899a353ae10b57ec7
     objects:
-    - name: Reel half 1
+    - name: Lower flange
       filament: 1
     printed_pieces: 1
-    notes: Print both reel halves in the supplied orientation. Print every plate for
-      one complete reel.
+    notes: Print both plates for one complete reel.
   - plate: 2
     catalogue_plate: 2
     part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth
-    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 11 Diameter 6 Depth — plate
-      2 of 2
+    name: GT2 storage reel, 164 mm — plate 2 of 2
     source_stls:
-    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/3dpr_solidcraft.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/part_2/3dpr.stl
     source_sha256:
-    - 3c01cfc2bda7a65b8c47b43dbb1883e00cb03d112ef1696f1b0fe9722bdf01c2
+    - 51126f1bd98a9d8ca4d0843a6525b2ad2e052d0fb448079a75dae19fb839276a
     objects:
-    - name: Reel half 2
+    - name: Upper flange
       filament: 1
     printed_pieces: 1
-    notes: Print both reel halves in the supplied orientation. Print every plate for
-      one complete reel.
+    notes: Print both plates for one complete reel.
 print_setup:
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
@@ -59,20 +55,20 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 7bb99474f2c502271529d1ae4bf38d8bf3ab0cc71414d559cd995c70cc53b2ca
-  slicer: Bambu Studio 02.09.02.62
+  sha256: 74376d19f7291451ce7efc031d4a51e90fb7098629780e369bea9bcec7356a80
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2549031
+    gcode_bytes: 2549191
     warnings: ''
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3824552
+    gcode_bytes: 3824382
     warnings: ''

@@ -1,11 +1,12 @@
 {
   "title": "OOBB timing-belt storage",
-  "summary": "3D-printable two-piece storage reels for timing belts, organised by belt size and reel diameter. The native SolidCraft files provide the print geometry; earlier OpenSCAD meshes are retained for comparison.",
-  "parts": "Each reel has two matching printed halves. Choose a reel diameter for the belt; the belt is separate.",
-  "assembly": "Print both halves in their supplied orientation and align the matching centre features. Check the belt fit and fastener clearances before use; the source does not specify a finished fastener selection.",
+  "summary": "Store GT2 timing belts on a two-piece printed reel. Choose an outside diameter from 89 to 164 mm.",
+  "parts": "Print both flanges for each reel. The belt is separate.",
+  "assembly": "Place the dimpled flange hub up and fit the perforated flange hub down. Match every countersink to a hex pocket. Fit one diagonal pair of screws from each side.",
   "modes": [
     "3dpr"
   ],
   "native_primary": true,
-  "native_recipe": "working_scad"
+  "native_recipe": "working_scad",
+  "example_id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth"
 }

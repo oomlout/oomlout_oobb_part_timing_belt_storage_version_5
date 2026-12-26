@@ -130992,6 +130992,7 @@
     "{'belt_size': 'gt2', 'depth': 9.0, 'diameter': 7, 'filter': '', 'generate_stl': False, 'height': 1, 'modes': ['3dpr'], 'navigation': False, 'oobb_details': {'depth': 6, 'height': 1, 'oobb_name': 'storage_reel', 'oobb_type': 'storage_reel', 'run_scad': True, 'run_solidcraft': 'working_scad', 'width': 1}, 'oobb_name': 'storage_reel', 'oomp_mode': 'project', 'oomp_run': False, 'overwrite': True, 'taxonomy_1': 'oobb', 'taxonomy_2': 'part', 'taxonomy_3': 'timing_belt', 'taxonomy_4': 'storage_reel', 'taxonomy_5': 'gt2_belt_size', 'taxonomy_6': '7_diameter', 'taxonomy_7': '6_depth', 'typ': 'fast', 'width': 1, 'mode': '3dpr', 'type': 'negative', 'shape': 'screw_countersunk', 'radius_name': 'm3', 'overhang': True, 'nut': True, 'pos': [-7.5, 7.5, -4.5], 'm': '#', 'rot': [0, 180, 0]}",
     "{'belt_size': 'gt2', 'depth': 6, 'diameter': 7, 'filter': '', 'generate_stl': False, 'height': 1, 'modes': ['3dpr'], 'navigation': False, 'oobb_details': {'depth': 6, 'height': 1, 'oobb_name': 'storage_reel', 'oobb_type': 'storage_reel', 'run_scad': True, 'run_solidcraft': 'working_scad', 'width': 1}, 'oobb_name': 'storage_reel', 'oomp_mode': 'project', 'oomp_run': False, 'overwrite': True, 'taxonomy_1': 'oobb', 'taxonomy_2': 'part', 'taxonomy_3': 'timing_belt', 'taxonomy_4': 'storage_reel', 'taxonomy_5': 'gt2_belt_size', 'taxonomy_6': '7_diameter', 'taxonomy_7': '6_depth', 'typ': 'fast', 'width': 1, 'mode': '3dpr', 'type': 'n', 'shape': 'oobb_slice', 'pos': [-100, -250, 0], 'm': '#'}"
   ],
+  "assembly_required": true,
   "belt_size": "gt2",
   "bip_39_2_word_array": [
     "genius",
@@ -131025,9 +131026,157 @@
   "bip_39_full_no_space": "geniususelessstoryusualunableuniversequartercombineloadpaperomitagent",
   "bip_39_full_space": "genius useless story usual unable universe quarter combine load paper omit agent",
   "bip_39_full_underscore": "genius_useless_story_usual_unable_universe_quarter_combine_load_paper_omit_agent",
+  "cut_stock": false,
   "depth": 6,
   "diameter": 7,
   "directory": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth",
+  "display_name": "GT2 storage reel, 104 mm",
+  "fit": {
+    "assumption": "M3 x 10 mm countersunk screws give full nut engagement with exposed tips. Check side clearance and belt fit on a trial build.",
+    "belt_gap": 6,
+    "countersink_depth": 1.9,
+    "countersink_radius": 3.6,
+    "evidence": "Production SolidCraft STL at the four diagonal stations. Hardware dimensions from the OOMP display models in source_file/assembly/provenance.json.",
+    "grid_probe_xy": [
+      30,
+      0
+    ],
+    "head_radius": 3,
+    "head_recess": 0.45,
+    "lower_web": 0.75,
+    "nut_across_flats": 5.5,
+    "nut_corner_radius": 3.462,
+    "nut_depth": 3,
+    "nut_thickness": 2.4,
+    "outside_diameter": 104,
+    "printed_bore": 3.6,
+    "screw_length": 10,
+    "stack": 9,
+    "units": "mm"
+  },
+  "guide": {
+    "hardware": {
+      "nut": {
+        "id": "hardware_nut_m3",
+        "material": "steel",
+        "name": "M3 hex nut",
+        "quantity": 4,
+        "repo": "oomp_hardware_bolt_version_5"
+      },
+      "screw": {
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+        "material": "steel",
+        "name": "M3 x 10 mm countersunk screw",
+        "quantity": 4,
+        "repo": "oomp_hardware_screw_version_5"
+      }
+    },
+    "notes": [
+      "Print both halves flat as supplied. Use plate 1. The printer profile uses black PLA. Teal identifies the printed parts in this guide.",
+      "Outside diameter 104 mm. The 45 mm hub leaves a 6 mm nominal gap. Check the actual belt width before winding.",
+      "The proposed M3 x 10 mm screws project about 1.5 mm beyond the opposite face. Leave clearance on both sides. Check fit before tightening."
+    ],
+    "steps": [
+      {
+        "action": "Find the lower flange by its solid outer face and shallow dimples. Rest it hub up. Check the four small screw passages.",
+        "add": [
+          "lower"
+        ],
+        "move": {},
+        "title": "Prepare the first flange"
+      },
+      {
+        "action": "Turn the perforated flange hub down. Match each round countersink to a hex pocket on the opposite face. Bring the hubs together.",
+        "add": [
+          "upper"
+        ],
+        "move": {
+          "upper": [
+            0,
+            0,
+            18.72
+          ]
+        },
+        "title": "Match the hubs"
+      },
+      {
+        "action": "Insert two screws through the round seats on the upper face. Hold a nut in each matching hex pocket underneath and start both threads.",
+        "add": [
+          "screw_1",
+          "screw_2",
+          "nut_1",
+          "nut_2"
+        ],
+        "eye": [
+          0.35,
+          -1.8,
+          0.85
+        ],
+        "move": {
+          "nut_1": [
+            0,
+            0,
+            -6
+          ],
+          "nut_2": [
+            0,
+            0,
+            -6
+          ],
+          "screw_1": [
+            0,
+            0,
+            10
+          ],
+          "screw_2": [
+            0,
+            0,
+            10
+          ]
+        },
+        "title": "First diagonal"
+      },
+      {
+        "action": "Flip the reel. Fit the other two screws and nuts from the opposite side. Snug all four evenly. Check that the flanges stay parallel.",
+        "add": [
+          "screw_3",
+          "screw_4",
+          "nut_3",
+          "nut_4"
+        ],
+        "eye": [
+          0.35,
+          -1.8,
+          -0.85
+        ],
+        "move": {
+          "nut_3": [
+            0,
+            0,
+            6
+          ],
+          "nut_4": [
+            0,
+            0,
+            6
+          ],
+          "screw_3": [
+            0,
+            0,
+            -10
+          ],
+          "screw_4": [
+            0,
+            0,
+            -10
+          ]
+        },
+        "title": "Opposite diagonal"
+      }
+    ],
+    "subtitle": "6 mm belt gap   /   Two printed flanges",
+    "title": "GT2 reel   /   104 mm"
+  },
   "id_no_class": "oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth",
   "id_no_size": "oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth",
   "id_no_type": "oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth",
@@ -131035,10 +131184,13 @@
   "kwargs": {
     "belt_size": "gt2",
     "depth": 6,
+    "depth_side": 1.5,
     "diameter": 7,
+    "fastener_pitch": 15,
     "filter": "",
     "generate_stl": false,
     "height": 1,
+    "hub_diameter": 45,
     "modes": [
       "3dpr"
     ],
@@ -131056,6 +131208,26 @@
     "oomp_mode": "project",
     "oomp_run": false,
     "overwrite": true,
+    "printed_pieces": [
+      {
+        "centre_x_mm": 0,
+        "color": "teal",
+        "index": 1,
+        "name": "Lower flange",
+        "plate": 1,
+        "role": "lower",
+        "slot": 1
+      },
+      {
+        "centre_x_mm": 120,
+        "color": "teal",
+        "index": 2,
+        "name": "Upper flange",
+        "plate": 1,
+        "role": "upper",
+        "slot": 1
+      }
+    ],
     "taxonomy_1": "oobb",
     "taxonomy_2": "part",
     "taxonomy_3": "timing_belt",
@@ -131088,19 +131260,33 @@
   "oobb_details": {
     "belt_size": "gt2",
     "depth": 6,
+    "depth_side": 1.5,
     "diameter": 7,
+    "fastener_pitch": 15,
     "height": 1,
-    "oobb_details": {
-      "depth": 6,
-      "height": 1,
-      "oobb_name": "storage_reel",
-      "oobb_type": "storage_reel",
-      "run_scad": true,
-      "run_solidcraft": "working_scad",
-      "width": 1
-    },
+    "hub_diameter": 45,
     "oobb_name": "storage_reel",
     "oobb_type": "storage_reel",
+    "printed_pieces": [
+      {
+        "centre_x_mm": 0,
+        "color": "teal",
+        "index": 1,
+        "name": "Lower flange",
+        "plate": 1,
+        "role": "lower",
+        "slot": 1
+      },
+      {
+        "centre_x_mm": 120,
+        "color": "teal",
+        "index": 2,
+        "name": "Upper flange",
+        "plate": 1,
+        "role": "upper",
+        "slot": 1
+      }
+    ],
     "run_scad": true,
     "run_solidcraft": "working_scad",
     "taxonomy_1": "oobb",
@@ -131300,7 +131486,10 @@
   "taxonomy_8": "",
   "taxonomy_9": "",
   "url_chat": "",
+  "printed_alpha": "3s8ozk",
+  "printed_bip39": "genius_useless_story_usual",
   "part_metadata": {
+    "assembly_required": true,
     "belt_size": "gt2",
     "bip_39_2_word_array": [
       "genius",
@@ -131334,9 +131523,157 @@
     "bip_39_full_no_space": "geniususelessstoryusualunableuniversequartercombineloadpaperomitagent",
     "bip_39_full_space": "genius useless story usual unable universe quarter combine load paper omit agent",
     "bip_39_full_underscore": "genius_useless_story_usual_unable_universe_quarter_combine_load_paper_omit_agent",
+    "cut_stock": false,
     "depth": 6,
     "diameter": 7,
     "directory": "parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth",
+    "display_name": "GT2 storage reel, 104 mm",
+    "fit": {
+      "assumption": "M3 x 10 mm countersunk screws give full nut engagement with exposed tips. Check side clearance and belt fit on a trial build.",
+      "belt_gap": 6,
+      "countersink_depth": 1.9,
+      "countersink_radius": 3.6,
+      "evidence": "Production SolidCraft STL at the four diagonal stations. Hardware dimensions from the OOMP display models in source_file/assembly/provenance.json.",
+      "grid_probe_xy": [
+        30,
+        0
+      ],
+      "head_radius": 3,
+      "head_recess": 0.45,
+      "lower_web": 0.75,
+      "nut_across_flats": 5.5,
+      "nut_corner_radius": 3.462,
+      "nut_depth": 3,
+      "nut_thickness": 2.4,
+      "outside_diameter": 104,
+      "printed_bore": 3.6,
+      "screw_length": 10,
+      "stack": 9,
+      "units": "mm"
+    },
+    "guide": {
+      "hardware": {
+        "nut": {
+          "id": "hardware_nut_m3",
+          "material": "steel",
+          "name": "M3 hex nut",
+          "quantity": 4,
+          "repo": "oomp_hardware_bolt_version_5"
+        },
+        "screw": {
+          "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+          "material": "steel",
+          "name": "M3 x 10 mm countersunk screw",
+          "quantity": 4,
+          "repo": "oomp_hardware_screw_version_5"
+        }
+      },
+      "notes": [
+        "Print both halves flat as supplied. Use plate 1. The printer profile uses black PLA. Teal identifies the printed parts in this guide.",
+        "Outside diameter 104 mm. The 45 mm hub leaves a 6 mm nominal gap. Check the actual belt width before winding.",
+        "The proposed M3 x 10 mm screws project about 1.5 mm beyond the opposite face. Leave clearance on both sides. Check fit before tightening."
+      ],
+      "steps": [
+        {
+          "action": "Find the lower flange by its solid outer face and shallow dimples. Rest it hub up. Check the four small screw passages.",
+          "add": [
+            "lower"
+          ],
+          "move": {},
+          "title": "Prepare the first flange"
+        },
+        {
+          "action": "Turn the perforated flange hub down. Match each round countersink to a hex pocket on the opposite face. Bring the hubs together.",
+          "add": [
+            "upper"
+          ],
+          "move": {
+            "upper": [
+              0,
+              0,
+              18.72
+            ]
+          },
+          "title": "Match the hubs"
+        },
+        {
+          "action": "Insert two screws through the round seats on the upper face. Hold a nut in each matching hex pocket underneath and start both threads.",
+          "add": [
+            "screw_1",
+            "screw_2",
+            "nut_1",
+            "nut_2"
+          ],
+          "eye": [
+            0.35,
+            -1.8,
+            0.85
+          ],
+          "move": {
+            "nut_1": [
+              0,
+              0,
+              -6
+            ],
+            "nut_2": [
+              0,
+              0,
+              -6
+            ],
+            "screw_1": [
+              0,
+              0,
+              10
+            ],
+            "screw_2": [
+              0,
+              0,
+              10
+            ]
+          },
+          "title": "First diagonal"
+        },
+        {
+          "action": "Flip the reel. Fit the other two screws and nuts from the opposite side. Snug all four evenly. Check that the flanges stay parallel.",
+          "add": [
+            "screw_3",
+            "screw_4",
+            "nut_3",
+            "nut_4"
+          ],
+          "eye": [
+            0.35,
+            -1.8,
+            -0.85
+          ],
+          "move": {
+            "nut_3": [
+              0,
+              0,
+              6
+            ],
+            "nut_4": [
+              0,
+              0,
+              6
+            ],
+            "screw_3": [
+              0,
+              0,
+              -10
+            ],
+            "screw_4": [
+              0,
+              0,
+              -10
+            ]
+          },
+          "title": "Opposite diagonal"
+        }
+      ],
+      "subtitle": "6 mm belt gap   /   Two printed flanges",
+      "title": "GT2 reel   /   104 mm"
+    },
     "id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth",
     "id_no_class": "oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth",
     "id_no_size": "oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth",
@@ -131345,10 +131682,13 @@
     "kwargs": {
       "belt_size": "gt2",
       "depth": 6,
+      "depth_side": 1.5,
       "diameter": 7,
+      "fastener_pitch": 15,
       "filter": "",
       "generate_stl": false,
       "height": 1,
+      "hub_diameter": 45,
       "modes": [
         "3dpr"
       ],
@@ -131366,6 +131706,26 @@
       "oomp_mode": "project",
       "oomp_run": false,
       "overwrite": true,
+      "printed_pieces": [
+        {
+          "centre_x_mm": 0,
+          "color": "teal",
+          "index": 1,
+          "name": "Lower flange",
+          "plate": 1,
+          "role": "lower",
+          "slot": 1
+        },
+        {
+          "centre_x_mm": 120,
+          "color": "teal",
+          "index": 2,
+          "name": "Upper flange",
+          "plate": 1,
+          "role": "upper",
+          "slot": 1
+        }
+      ],
       "taxonomy_1": "oobb",
       "taxonomy_2": "part",
       "taxonomy_3": "timing_belt",
@@ -131398,19 +131758,33 @@
     "oobb_details": {
       "belt_size": "gt2",
       "depth": 6,
+      "depth_side": 1.5,
       "diameter": 7,
+      "fastener_pitch": 15,
       "height": 1,
-      "oobb_details": {
-        "depth": 6,
-        "height": 1,
-        "oobb_name": "storage_reel",
-        "oobb_type": "storage_reel",
-        "run_scad": true,
-        "run_solidcraft": "working_scad",
-        "width": 1
-      },
+      "hub_diameter": 45,
       "oobb_name": "storage_reel",
       "oobb_type": "storage_reel",
+      "printed_pieces": [
+        {
+          "centre_x_mm": 0,
+          "color": "teal",
+          "index": 1,
+          "name": "Lower flange",
+          "plate": 1,
+          "role": "lower",
+          "slot": 1
+        },
+        {
+          "centre_x_mm": 120,
+          "color": "teal",
+          "index": 2,
+          "name": "Upper flange",
+          "plate": 1,
+          "role": "upper",
+          "slot": 1
+        }
+      ],
       "run_scad": true,
       "run_solidcraft": "working_scad",
       "taxonomy_1": "oobb",
@@ -131609,16 +131983,21 @@
     "taxonomy_7_upper_length_5": "6_DEP",
     "taxonomy_8": "",
     "taxonomy_9": "",
-    "url_chat": ""
+    "url_chat": "",
+    "printed_alpha": "3s8ozk",
+    "printed_bip39": "genius_useless_story_usual"
   },
   "geometric_initializer_id": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5_storage_reel",
   "effective_parameters": {
     "belt_size": "gt2",
     "depth": 6,
+    "depth_side": 1.5,
     "diameter": 7,
+    "fastener_pitch": 15,
     "filter": "",
     "generate_stl": false,
     "height": 1,
+    "hub_diameter": 45,
     "modes": [
       "3dpr"
     ],
@@ -131636,6 +132015,26 @@
     "oomp_mode": "project",
     "oomp_run": false,
     "overwrite": true,
+    "printed_pieces": [
+      {
+        "centre_x_mm": 0,
+        "color": "teal",
+        "index": 1,
+        "name": "Lower flange",
+        "plate": 1,
+        "role": "lower",
+        "slot": 1
+      },
+      {
+        "centre_x_mm": 120,
+        "color": "teal",
+        "index": 2,
+        "name": "Upper flange",
+        "plate": 1,
+        "role": "upper",
+        "slot": 1
+      }
+    ],
     "taxonomy_1": "oobb",
     "taxonomy_2": "part",
     "taxonomy_3": "timing_belt",
@@ -177368,7 +177767,7 @@
   },
   "builder": {
     "path": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\working_scad.py",
-    "sha256": "6cbbd7c85d79bdf7d4e100a43950cf2de5af6fbd4b47a463c8daeb8efc56fb5e",
+    "sha256": "f104481e017df899e8efab55081664bfd3fc8b91fc3d554d1f1797d7f1414f46",
     "function": "get_storage_reel",
     "api": "solidcraft",
     "recipe_source": "working_scad"

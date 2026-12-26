@@ -4,6 +4,7 @@ from pathlib import Path
 import sys
 
 import trimesh
+from working_pieces import flanges
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "components/print_profiles"))
@@ -17,32 +18,38 @@ def main(**kwargs):
     kwargs.setdefault("filter", "")
     kwargs.setdefault("slice_profiles", False)
     settings = config(ROOT)
-    filename = "3dpr_solidcraft.stl" if settings.get("native_primary") else "3dpr.stl"
     plates = []
     for folder, record in records(ROOT):
         identity = record["id"]
         if not record.get("oobb_details") or kwargs["filter"] not in identity:
             continue
-        source = folder / filename
-        pieces = list(trimesh.load_mesh(source).split(only_watertight=False))
-        if len(pieces) != 2 or any(not mesh.is_watertight or not mesh.is_volume for mesh in pieces):
-            raise ValueError(f"Expected two closed reel halves for {identity}")
-        for mesh in pieces:
-            # The native production layout has its bed at Z=-4.5 mm.
-            # Translate vertically without changing either print orientation.
-            mesh.apply_translation([0, 0, -mesh.bounds[0, 2]])
-        named = [(f"Reel half {number}", mesh) for number, mesh in enumerate(pieces, 1)]
-        label = record.get("name_proper") or identity.replace("_", " ")
-        extent = trimesh.util.concatenate(pieces).extents
-        groups = [named] if extent[0] <= 250 and extent[1] <= 250 else [[piece] for piece in named]
-        for number, group in enumerate(groups, 1):
-            suffix = f" — plate {number} of {len(groups)}" if len(groups) > 1 else ""
-            notes = "Print both reel halves in the supplied orientation."
-            if len(groups) > 1:
-                notes += " Print every plate for one complete reel."
+        stations = list(flanges(folder,record))
+        groups = {}
+        for spec,mesh in stations:
+            source = folder / f"part_{spec['index']}" / "3dpr.stl"
+            if not source.exists() or source.read_bytes() != mesh.export(file_type="stl"):
+                raise ValueError(f"Run working_pieces.py to refresh {source}")
+            mesh=trimesh.load_mesh(source)
+            mesh.apply_translation([spec["centre_x_mm"],0,0])
+            groups.setdefault(spec["plate"],[]).append((spec,mesh))
+        if sorted(groups)!=list(range(1,len(groups)+1)):
+            raise ValueError(f'Non-contiguous plate numbers for {identity}')
+        label = record["display_name"]
+        for number, group in groups.items():
+            extent = trimesh.util.concatenate([mesh for _,mesh in group]).extents
+            if max(extent[:2])>250:
+                raise ValueError(f"Plate {number} exceeds the 250 mm working envelope")
+            suffix = f" — plate {number} of {len(groups)}" if len(groups)>1 else ""
+            notes = "Print both flanges flat. Use the supplied orientations."
+            if len(groups)>1:
+                notes = "Print both plates for one complete reel."
+            sources=[]
+            for spec,mesh in group:
+                path=folder/f"part_{spec['index']}"/"3dpr.stl"
+                sources.append(path.relative_to(ROOT).as_posix())
             plates.append(SummaryPlate(
-                part_id=identity, name=label + suffix, pieces=group,
-                source_stls=[source.relative_to(ROOT).as_posix()], notes=notes,
+                part_id=identity, name=label+suffix, pieces=[(spec["name"],mesh) for spec,mesh in group],
+                source_stls=sources, notes=notes, filaments=[spec['slot'] for spec,_ in group],
                 keep_layout=True,
             ))
     indexes = publish_print_projects(

@@ -1,9 +1,13 @@
-import oomp
-import oomp_helper
 import copy
-import oomlout_roboclick
 
 def main(**kwargs):
+    from catalogue import ROOT, sync_sources
+    root = kwargs.get('root', ROOT)
+    selection = kwargs.get('filter', '')
+    return sync_sources(root, selection)
+
+
+def legacy_load(**kwargs):
     load_parts(**kwargs)
 
 def load_parts(**kwargs):
@@ -13,6 +17,9 @@ def load_parts(**kwargs):
     create_generic(**kwargs)
 
 def create_generic(**kwargs):
+    import oomp
+    import oomp_helper
+    import oomlout_roboclick
     print(f"  loading parts from part_source")
     things = {}
 
@@ -242,5 +249,4 @@ def create_generic(**kwargs):
 
 
 if __name__ == "__main__":
-    # run the function
-    load_parts()
+    main()

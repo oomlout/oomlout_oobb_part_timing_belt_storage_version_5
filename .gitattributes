@@ -25,5 +25,6 @@
 *.md whitespace=cr-at-eol,-blank-at-eol
 
 # Editable printer projects and printable documents are binary archives.
-*.3mf -text
-*.pdf -text
+*.glb binary
+*.3mf binary
+*.pdf binary

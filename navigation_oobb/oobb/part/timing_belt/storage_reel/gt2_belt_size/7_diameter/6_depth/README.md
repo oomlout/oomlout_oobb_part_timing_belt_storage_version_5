@@ -1,346 +1,27 @@
 <!-- oobb-presentation:start -->
-# Oobb Part Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth
+# GT2 storage reel, 104 mm
 
 AI-generated images and instructions. Errors possible.
 
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_timing_belt_storage_version_5/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/assembly_instructions.html) · [PDF](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/assembly_instructions.pdf) · [Offline HTML](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/assembly_instructions.html) · [Print project](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/working.3mf) · [Parts CSV](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/parts.csv)
+
+[<img src="../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/assembled.png" width="480" alt="Assembled reel">](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/assembled.png)
+
 ## Summary
 
-3D-printable two-piece storage reels for timing belts, organised by belt size and reel diameter. The native SolidCraft files provide the print geometry; earlier OpenSCAD meshes are retained for comparison.
+The two printed flanges measure 104 mm across and leave a 6 mm nominal gap for GT2 timing belt. The hub is 45 mm in diameter. Check the actual belt width before printing.
 
-This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
-
-[![CAD preview](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr_presentation.png)](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/)
+[Catalogue](../../../../../../../../README.md) · [Build notes](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/README_AI.md) · [Editable definition](../../../../../../../../config/part_details/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/working.yaml)
 
 ## Details
 
-**Full OOMP ID:** `oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth`
+Full OOMP ID   `oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth`
 
-[Part folder](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/) · [OOBB navigation](../../../../../../../)
+[<img src="../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr_presentation.png" width="640" alt="Print orientation and dimensions">](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr_presentation.png)
 
-| Field | Value |
-| --- | --- |
-| Belt Size | gt2 |
-| Depth | 6 |
-| Diameter | 7 |
-| Height | 1 |
-| Oobb Name | storage_reel |
-| Oobb Type | storage_reel |
-| Taxonomy 1 | oobb |
-| Taxonomy 2 | part |
-| Taxonomy 3 | timing_belt |
-| Taxonomy 4 | storage_reel |
-| Taxonomy 5 | gt2_belt_size |
-| Taxonomy 6 | 7_diameter |
-| Taxonomy 7 | 6_depth |
-| Width | 1 |
-| Taxonomy | oobb / part / timing_belt / storage_reel / gt2_belt_size / 7_diameter / 6_depth |
-
-<details>
-<summary>Full part details: all working.yaml fields</summary>
-
-```yaml
-belt_size: gt2
-bip_39_2_word_array:
-- genius
-- useless
-bip_39_2_word_no_space: geniususeless
-bip_39_2_word_space: genius useless
-bip_39_2_word_underscore: genius_useless
-bip_39_3_word_array:
-- genius
-- useless
-- story
-bip_39_3_word_no_space: geniususelessstory
-bip_39_3_word_space: genius useless story
-bip_39_3_word_underscore: genius_useless_story
-bip_39_full_array:
-- genius
-- useless
-- story
-- usual
-- unable
-- universe
-- quarter
-- combine
-- load
-- paper
-- omit
-- agent
-bip_39_full_no_space: geniususelessstoryusualunableuniversequartercombineloadpaperomitagent
-bip_39_full_space: genius useless story usual unable universe quarter combine load
-  paper omit agent
-bip_39_full_underscore: genius_useless_story_usual_unable_universe_quarter_combine_load_paper_omit_agent
-depth: 6
-diameter: 7
-directory: parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-id: oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-id_no_class: oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-id_no_size: oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-id_no_type: oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-id_oobb: oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-kwargs:
-  belt_size: gt2
-  depth: 6
-  diameter: 7
-  filter: ''
-  generate_stl: false
-  height: 1
-  modes:
-  - 3dpr
-  navigation: false
-  oobb_details:
-    depth: 6
-    height: 1
-    oobb_name: storage_reel
-    oobb_type: storage_reel
-    run_scad: true
-    run_solidcraft: working_scad
-    width: 1
-  oobb_name: storage_reel
-  oomp_mode: project
-  oomp_run: false
-  overwrite: true
-  taxonomy_1: oobb
-  taxonomy_2: part
-  taxonomy_3: timing_belt
-  taxonomy_4: storage_reel
-  taxonomy_5: gt2_belt_size
-  taxonomy_6: 7_diameter
-  taxonomy_7: 6_depth
-  typ: fast
-  width: 1
-link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-md5: 60fe035a781ec5dbabd96f82f3fe6982
-md5_10: 60fe035a78
-md5_10_upper: 60FE035A78
-md5_5: 60fe0
-md5_5_upper: 60FE0
-md5_6: 60fe03
-md5_6_alpha: 3s8oz
-md5_6_alpha_upper: 3S8OZ
-md5_6_upper: 60FE03
-name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth
-name_no_class: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth
-name_no_size: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth
-name_no_type: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth
-name_proper: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth
-name_space: oobb part timing belt storage reel gt2 belt size 7 diameter 6 depth
-name_upper: OOBB PART TIMING BELT STORAGE REEL GT2 BELT SIZE 7 DIAMETER 6 DEPTH
-oobb_details:
-  belt_size: gt2
-  depth: 6
-  diameter: 7
-  height: 1
-  oobb_details:
-    depth: 6
-    height: 1
-    oobb_name: storage_reel
-    oobb_type: storage_reel
-    run_scad: true
-    run_solidcraft: working_scad
-    width: 1
-  oobb_name: storage_reel
-  oobb_type: storage_reel
-  run_scad: true
-  run_solidcraft: working_scad
-  taxonomy_1: oobb
-  taxonomy_2: part
-  taxonomy_3: timing_belt
-  taxonomy_4: storage_reel
-  taxonomy_5: gt2_belt_size
-  taxonomy_6: 7_diameter
-  taxonomy_7: 6_depth
-  width: 1
-oobb_name: storage_reel
-oobb_type: storage_reel
-oomlout_ai_roboclick_1:
-  actions:
-  - command: text_jinja_template
-    convert_to_pdf: false
-    convert_to_png: false
-    dict_data:
-      belt_size: gt2
-      depth: 6
-      diameter: 7
-      directory: parts\oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-      name: oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-      name_proper: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth
-      name_space: oobb part timing belt storage reel gt2 belt size 7 diameter 6 depth
-      name_upper: OOBB PART TIMING BELT STORAGE REEL GT2 BELT SIZE 7 DIAMETER 6 DEPTH
-      oobb_details:
-        belt_size: gt2
-        depth: 6
-        diameter: 7
-        height: 1
-        oobb_details:
-          depth: 6
-          height: 1
-          oobb_name: storage_reel
-          oobb_type: storage_reel
-          run_scad: true
-          run_solidcraft: working_scad
-          width: 1
-        oobb_name: storage_reel
-        oobb_type: storage_reel
-        run_scad: true
-        run_solidcraft: working_scad
-        taxonomy_1: oobb
-        taxonomy_2: part
-        taxonomy_3: timing_belt
-        taxonomy_4: storage_reel
-        taxonomy_5: gt2_belt_size
-        taxonomy_6: 7_diameter
-        taxonomy_7: 6_depth
-        width: 1
-      oobb_type: storage_reel
-      taxonomy_1: oobb
-      taxonomy_10: ''
-      taxonomy_11: ''
-      taxonomy_12: ''
-      taxonomy_13: ''
-      taxonomy_14: ''
-      taxonomy_15: ''
-      taxonomy_2: part
-      taxonomy_3: timing_belt
-      taxonomy_4: storage_reel
-      taxonomy_5: gt2_belt_size
-      taxonomy_6: 7_diameter
-      taxonomy_7: 6_depth
-      taxonomy_8: ''
-      taxonomy_9: ''
-      url_chat: ''
-    dict_data_files: {}
-    dict_data_files_exists: {}
-    file_output: label_oomp.svg
-    file_template: C:\gh\oomlout_oobb_part_timing_belt_storage_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
-    search_and_replace: []
-  file_test: label_oomp.pdf
-  retries_until_complete: 0
-oomp_key: oomp_oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-project_name: C:\gh\oomlout_oobb_part_timing_belt_storage_version_5
-taxonomy_1: oobb
-taxonomy_10: ''
-taxonomy_11: ''
-taxonomy_12: ''
-taxonomy_13: ''
-taxonomy_14: ''
-taxonomy_15: ''
-taxonomy_1_capital: Oobb
-taxonomy_1_first_letter: o
-taxonomy_1_first_letter_upper: O
-taxonomy_1_length_1: o
-taxonomy_1_length_2: oo
-taxonomy_1_length_3: oob
-taxonomy_1_length_4: oobb
-taxonomy_1_length_5: oobb
-taxonomy_1_upper: OOBB
-taxonomy_1_upper_length_1: O
-taxonomy_1_upper_length_2: OO
-taxonomy_1_upper_length_3: OOB
-taxonomy_1_upper_length_4: OOBB
-taxonomy_1_upper_length_5: OOBB
-taxonomy_2: part
-taxonomy_2_capital: Part
-taxonomy_2_first_letter: p
-taxonomy_2_first_letter_upper: P
-taxonomy_2_length_1: p
-taxonomy_2_length_2: pa
-taxonomy_2_length_3: par
-taxonomy_2_length_4: part
-taxonomy_2_length_5: part
-taxonomy_2_upper: PART
-taxonomy_2_upper_length_1: P
-taxonomy_2_upper_length_2: PA
-taxonomy_2_upper_length_3: PAR
-taxonomy_2_upper_length_4: PART
-taxonomy_2_upper_length_5: PART
-taxonomy_3: timing_belt
-taxonomy_3_capital: Timing Belt
-taxonomy_3_first_letter: t
-taxonomy_3_first_letter_upper: T
-taxonomy_3_length_1: t
-taxonomy_3_length_2: ti
-taxonomy_3_length_3: tim
-taxonomy_3_length_4: timi
-taxonomy_3_length_5: timin
-taxonomy_3_upper: TIMING_BELT
-taxonomy_3_upper_length_1: T
-taxonomy_3_upper_length_2: TI
-taxonomy_3_upper_length_3: TIM
-taxonomy_3_upper_length_4: TIMI
-taxonomy_3_upper_length_5: TIMIN
-taxonomy_4: storage_reel
-taxonomy_4_capital: Storage Reel
-taxonomy_4_first_letter: s
-taxonomy_4_first_letter_upper: S
-taxonomy_4_length_1: s
-taxonomy_4_length_2: st
-taxonomy_4_length_3: sto
-taxonomy_4_length_4: stor
-taxonomy_4_length_5: stora
-taxonomy_4_upper: STORAGE_REEL
-taxonomy_4_upper_length_1: S
-taxonomy_4_upper_length_2: ST
-taxonomy_4_upper_length_3: STO
-taxonomy_4_upper_length_4: STOR
-taxonomy_4_upper_length_5: STORA
-taxonomy_5: gt2_belt_size
-taxonomy_5_capital: Gt2 Belt Size
-taxonomy_5_first_letter: g
-taxonomy_5_first_letter_upper: G
-taxonomy_5_length_1: g
-taxonomy_5_length_2: gt
-taxonomy_5_length_3: gt2
-taxonomy_5_length_4: gt2_
-taxonomy_5_length_5: gt2_b
-taxonomy_5_upper: GT2_BELT_SIZE
-taxonomy_5_upper_length_1: G
-taxonomy_5_upper_length_2: GT
-taxonomy_5_upper_length_3: GT2
-taxonomy_5_upper_length_4: GT2_
-taxonomy_5_upper_length_5: GT2_B
-taxonomy_6: 7_diameter
-taxonomy_6_capital: 7 Diameter
-taxonomy_6_first_letter: '7'
-taxonomy_6_first_letter_upper: '7'
-taxonomy_6_length_1: '7'
-taxonomy_6_length_2: '7_'
-taxonomy_6_length_3: 7_d
-taxonomy_6_length_4: 7_di
-taxonomy_6_length_5: 7_dia
-taxonomy_6_upper: 7_DIAMETER
-taxonomy_6_upper_length_1: '7'
-taxonomy_6_upper_length_2: '7_'
-taxonomy_6_upper_length_3: 7_D
-taxonomy_6_upper_length_4: 7_DI
-taxonomy_6_upper_length_5: 7_DIA
-taxonomy_7: 6_depth
-taxonomy_7_capital: 6 Depth
-taxonomy_7_first_letter: '6'
-taxonomy_7_first_letter_upper: '6'
-taxonomy_7_length_1: '6'
-taxonomy_7_length_2: '6_'
-taxonomy_7_length_3: 6_d
-taxonomy_7_length_4: 6_de
-taxonomy_7_length_5: 6_dep
-taxonomy_7_upper: 6_DEPTH
-taxonomy_7_upper_length_1: '6'
-taxonomy_7_upper_length_2: '6_'
-taxonomy_7_upper_length_3: 6_D
-taxonomy_7_upper_length_4: 6_DE
-taxonomy_7_upper_length_5: 6_DEP
-taxonomy_8: ''
-taxonomy_9: ''
-url_chat: ''
-```
-
-</details>
+[Native print STL](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr_solidcraft.stl) · [STEP](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr.step) · [SolidCraft](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr.solidcraft) · [Nominal STL](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/true_solidcraft.stl) · [OpenSCAD comparison](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr.scad) · [Metadata](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/working.yaml) · [Fit checks](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/fit_checks.json)
 
 ## Parts
-
-Each reel has two matching printed halves. Choose a reel diameter for the belt; the belt is separate.
 
 ### Print plates
 
@@ -350,11 +31,60 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | Oobb Part Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth | 2 | Print both reel halves in the supplied orientation. |
+| 1 | GT2 storage reel, 104 mm | 2 | Print both flanges flat. Use the supplied orientations. |
 
 [Plate details (YAML)](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/plates.yaml)
 
+Print each flange once with the flat outside face on the bed. Teal identifies the prints in the illustrations. The printer profile uses black PLA.
+
+| Preview | Flange | Plate | Short code | Downloads |
+| --- | --- | --- | --- | --- |
+| [<img src="../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_1/3dpr.png" width="110" alt="Lower flange">](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_1) | [Lower flange](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_1) | 1 | [3s8ozk_1](https://oom.lt/a/3s8ozk_1) | [STL](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_1/3dpr.stl) · [OpenSCAD](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_1/3dpr.scad) · [Preview](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_1/3dpr.png) |
+| [<img src="../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_2/3dpr.png" width="110" alt="Upper flange">](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_2) | [Upper flange](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_2) | 1 | [3s8ozk_2](https://oom.lt/a/3s8ozk_2) | [STL](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_2/3dpr.stl) · [OpenSCAD](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_2/3dpr.scad) · [Preview](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_2/3dpr.png) |
+
+- 4 × [M3 hex nut](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3)
+
+- 4 × [M3 x 10 mm countersunk screw](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length)
+
+Use part names for direct links if a short code is unavailable.
+
 ## Assembly
 
-Print both halves in their supplied orientation and align the matching centre features. Check the belt fit and fastener clearances before use; the source does not specify a finished fastener selection.
+The proposed M3 x 10 mm screws project about 1.5 mm beyond the opposite face. Leave clearance on both sides. Check fit before tightening.
+
+### 1. Prepare the first flange
+
+Find the lower flange by its solid outer face and shallow dimples. Rest it hub up. Check the four small screw passages.
+
+1 × [Lower flange](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_1) ([3s8ozk_1](https://oom.lt/a/3s8ozk_1))
+
+[<img src="../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/cards/step_01.png" width="520" alt="Prepare the first flange">](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/cards/step_01.png)
+
+### 2. Match the hubs
+
+Turn the perforated flange hub down. Match each round countersink to a hex pocket on the opposite face. Bring the hubs together.
+
+1 × [Upper flange](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_2) ([3s8ozk_2](https://oom.lt/a/3s8ozk_2))
+
+[<img src="../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/cards/step_02.png" width="520" alt="Match the hubs">](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/cards/step_02.png)
+
+### 3. First diagonal
+
+Insert two screws through the round seats on the upper face. Hold a nut in each matching hex pocket underneath and start both threads.
+
+2 × [M3 x 10 mm countersunk screw](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length) ([9z21wl](https://oom.lt/a/9z21wl)) · 2 × [M3 hex nut](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3) ([3vb5bz](https://oom.lt/a/3vb5bz))
+
+[<img src="../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/cards/step_03.png" width="520" alt="First diagonal">](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/cards/step_03.png)
+
+### 4. Opposite diagonal
+
+Flip the reel. Fit the other two screws and nuts from the opposite side. Snug all four evenly. Check that the flanges stay parallel.
+
+2 × [M3 x 10 mm countersunk screw](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length) ([9z21wl](https://oom.lt/a/9z21wl)) · 2 × [M3 hex nut](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3) ([3vb5bz](https://oom.lt/a/3vb5bz))
+
+[<img src="../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/cards/step_04.png" width="520" alt="Opposite diagonal">](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/cards/step_04.png)
+
+The fastener selection is based on CAD clearance. Physical fit and winding have yet to be tested.
+
+[Full assembly record](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/assembly_manifest.json) · [All piece codes](../../../../../../../../parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/pieces.json)
 <!-- oobb-presentation:end -->

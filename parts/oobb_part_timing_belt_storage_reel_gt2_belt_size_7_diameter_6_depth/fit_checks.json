@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "source_sha256": {
+    "lower": "0f80d841556b744cc0a9d461145c6c79ad594112dcedf02581718f95daebca28",
+    "upper": "ca182eaa5586cd3cad3af5912021f3f351e6ea9f9d3097c10eb0bfb2a0fd93aa",
+    "nut": "7a40e6c0fa302c1c32f53b57d4e5a3c189cd1f3d0ac011b61827077558fcfdf9",
+    "screw": "5dca7fefcac46ca42679a871336ed5bcb3507a1675c83776be5b141c5ea479f8"
+  },
+  "station_count": 4,
+  "faces_checked": 2,
+  "overlap_mm3": {
+    "lower_screw": 6.684149205431432e-06,
+    "upper_screw": 6.678694118981744e-06,
+    "lower_nut": 4.362715961766992e-07,
+    "upper_nut": 2.7542458660945315e-07
+  },
+  "tip_past_nut_mm": 2.05,
+  "tip_past_flange_mm": 1.45,
+  "scope": "CAD clearance only. Thread engagement and fit need a physical trial."
+}

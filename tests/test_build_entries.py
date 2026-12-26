@@ -35,7 +35,7 @@ class BuildEntryTests(unittest.TestCase):
     def test_make_all_uses_catalogue_without_legacy_gui_actions(self):
         with patch('catalogue.build') as build:
             load('action_make_all.py').main(filter='6_diameter',workers=1)
-        build.assert_called_once_with(part_filter='6_diameter',workers=1,native=False,legacy_actions=False,populate=False)
+        build.assert_called_once_with(part_filter='6_diameter',workers=1,native=False,legacy_actions=False,populate=True,slice_profiles=False)
 
 
     def test_make_all_keeps_configured_scad_native_recipe(self):

@@ -1,0 +1,30 @@
+[
+  {
+    "parent": "oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth",
+    "index": 1,
+    "role": "lower",
+    "name": "Lower flange",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/32rzln_1",
+      "bip": "https://oom.lt/bip/excite_trumpet_jungle_room_1",
+      "md5": "https://oom.lt/md5/4edd31_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth_1"
+    }
+  },
+  {
+    "parent": "oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth",
+    "index": 2,
+    "role": "upper",
+    "name": "Upper flange",
+    "folder": "part_2",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/32rzln_2",
+      "bip": "https://oom.lt/bip/excite_trumpet_jungle_room_2",
+      "md5": "https://oom.lt/md5/4edd31_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth_2"
+    }
+  }
+]

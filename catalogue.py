@@ -1,7 +1,7 @@
 """Deterministic catalogue build, Markdown navigation and validation.
 
-Project geometry remains in working_scad.py. Current parts_source records are the
-authoritative catalogue; archives and legacy desktop automation are never scanned.
+Project geometry remains in working_scad.py. The declarations in config/part_details
+populate parts_source. Archives and legacy desktop automation are never scanned.
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -72,6 +72,9 @@ def generated(path, body):
 
 def page(part, source, destination, cfg):
     root = source.parent.parent
+    if part.get("assembly_required"):
+        from working_documentation import part_body
+        return part_body(part,source,destination)
     detail = part.get('oobb_details') or {}
     purchased = not detail
     title = part.get('name_proper') or part['id'].replace('_', ' ').title()
@@ -127,7 +130,7 @@ def navigation(root=ROOT):
         target=nav/leaf/'README.md'
         pages[target]=generated(target,page(part,source,target,cfg))
         pages[nav/leaf/'oomp_id.txt']=part['id']+'\n'
-        if part.get('oobb_details'):
+        if part.get('oobb_details') and (cfg.get('native_primary') or (source/stl_name).is_file()):
             mesh_copies[nav/leaf/stl_name] = source/stl_name
         canonical=source/'README.md';pages[canonical]=generated(canonical,page(part,source,canonical,cfg))
     if any(a != b and a in b.parents for a in leaves for b in leaves):
@@ -157,7 +160,12 @@ def navigation(root=ROOT):
            '[Build and maintenance guide](CATALOGUE_BUILD.md)','',
            '## Parts','',cfg['parts'],'','## 3D Print','','The combined editable printer projects are in [`output/main/`](output/main/), with the [readable plate index](output/main/README.md). Each reel has its own 3MF and plate description in its part folder.','','## Assembly','',cfg['assembly'],'']
     if (root/'PROJECT_GUIDE.md').exists():lines+=['[Project guide and existing assembly notes](PROJECT_GUIDE.md)','']
-    pages[dest]=generated(dest,'\n'.join(lines))
+    if all(record.get("assembly_required") for _,record in active):
+        from working_documentation import catalogue_body,maintenance
+        pages[dest]=generated(dest,catalogue_body(root,active,cfg,relative(discovery,dest)))
+        maintenance(root,active)
+    else:
+        pages[dest]=generated(dest,'\n'.join(lines))
     # Compute and validate every page before replacing anything.
     for p,content in pages.items():
         p.parent.mkdir(parents=True,exist_ok=True)
@@ -211,6 +219,12 @@ def sync_sources(root=ROOT, part_filter=''):
         target=root/'parts'/p.parent.name/'working.yaml';target.parent.mkdir(parents=True,exist_ok=True)
         existing=yaml.safe_load(target.read_text(encoding='utf-8')) if target.exists() else {}
         existing.update(data);existing['id']=p.parent.name
+        if data.get('assembly_required'):
+            from oomp_labels import digest_for, printed_codes
+            digest=digest_for(p.parent.name)
+            existing.update(md5=digest,md5_6=digest[:6])
+            code,words=printed_codes(existing)
+            existing.update(printed_alpha=code,printed_bip39=words)
         existing.setdefault('name_proper',p.parent.name.replace('_',' ').title())
         target.write_text(yaml.safe_dump(existing,sort_keys=False,allow_unicode=True),encoding='utf-8')
 
@@ -219,13 +233,14 @@ def openscad():
     if not exe:raise FileNotFoundError('Set OPENSCAD_EXE or add OpenSCAD to PATH')
     return exe
 
-def build(part_filter='', workers=2, native=False, legacy_actions=False, populate=False):
+def build(part_filter='', workers=2, native=False, legacy_actions=False, populate=True, slice_profiles=False):
     root=ROOT
     os.chdir(root)
     if populate:
         import working_oomp_populate
         working_oomp_populate.main(filter=part_filter)
-    sync_sources(root,part_filter)
+    import working_oomp
+    working_oomp.main(root=root, filter=part_filter)
     import working_scad
     modes=config(root).get('modes',['3dpr'])
     working_scad.main(filter=part_filter,typ='fast',save_type='none',navigation=False,overwrite=True,modes=modes,oomp_run=False,generate_stl=False)
@@ -261,8 +276,10 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
         working_action.main(filter=part_filter)
     import render_parts
     render_parts.main(part_filter=part_filter,workers=min(workers,2))
-    import working_3mf
-    working_3mf.main(filter=part_filter)
+    import working_pieces, working_3mf, working_assembly
+    working_pieces.main(filter=part_filter)
+    working_3mf.main(filter=part_filter, slice_profiles=slice_profiles)
+    working_assembly.main(filter=part_filter)
     navigation(root)
     return verify(root)
 
@@ -286,6 +303,9 @@ def verify(root=ROOT):
             if sha(root/r[pathkey])!=r[hashkey]:raise ValueError('Stale artifact: '+r[pathkey])
         if not valid_png(root/r['image'],(1600,1000)):raise ValueError('Invalid PNG')
     pages=[root/'README.md',*(s/'README.md' for s,_ in parts),*(root/'navigation_oobb').rglob('README.md')]
+    pages.extend(root.glob('parts/*/part_*/README.md'))
+    pages.extend(root.glob('parts/*/README_AI.md'))
+    pages.extend(root.glob('README_AI.md'))
     links=0
     for p in pages:
         content=p.read_text(encoding='utf-8')
@@ -310,9 +330,10 @@ def cli():
     parser.add_argument('--workers',type=int,default=2,choices=[1,2,3,4])
     parser.add_argument('--native',action='store_true')
     parser.add_argument('--legacy-actions',action='store_true')
-    parser.add_argument('--populate',action='store_true',help='Explicitly rerun the catalogue definition before building')
+    parser.add_argument('--populate',action=argparse.BooleanOptionalAction,default=True)
+    parser.add_argument('--slice',action='store_true',dest='slice_profiles',help='Check all delivered plates in Bambu Studio')
     a=parser.parse_args()
-    if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate)
+    if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate,a.slice_profiles)
     elif a.command=='docs':navigation()
     elif a.command=='verify':verify()
     else:

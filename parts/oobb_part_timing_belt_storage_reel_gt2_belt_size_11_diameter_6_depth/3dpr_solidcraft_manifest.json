@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempt_id": "dec6fca7de97",
+  "attempt_id": "f344462955be",
   "part_id": "oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth",
   "backend": "solidcraft",
   "mode": "3dpr",
@@ -8,15 +8,15 @@
   "execution_outcome": "known_success",
   "artifacts": [
     {
-      "path": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\dec6fca7de97\\generated.solidcraft",
-      "sha256": "a5de98c81dbe699ab4b1bc9ce0f9c8cb4e8ce250ac45d30b5d8da3b7e48f810a",
+      "path": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\f344462955be\\generated.solidcraft",
+      "sha256": "4731121d524f31439ac2040b097ca38d231079edc685a5476aa5820f920493cd",
       "format": "solidcraft",
       "units": "mm",
       "mode": "3dpr",
       "verification": "not requested; command success and native structural health checked"
     },
     {
-      "path": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\dec6fca7de97\\generated.step",
+      "path": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\f344462955be\\generated.step",
       "sha256": "784bd8108e642c185fed1947024567426b298e2f10b43198ef7a4cfd4734ec5d",
       "format": "step",
       "units": "mm",
@@ -24,7 +24,7 @@
       "verification": "not requested; command success and native structural health checked"
     },
     {
-      "path": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\dec6fca7de97\\generated.stl",
+      "path": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\f344462955be\\generated.stl",
       "sha256": "3c01cfc2bda7a65b8c47b43dbb1883e00cb03d112ef1696f1b0fe9722bdf01c2",
       "format": "stl",
       "units": "mm",
@@ -37,7 +37,7 @@
   "provenance": {
     "source_state": {},
     "input_path": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\parts\\oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth\\working.yaml",
-    "input_sha256": "bff5252839c52ebd89e45e006f105e614ea921a4285197fb16e271497c949cd5",
+    "input_sha256": "579ea0611a17cefbd7d61e93c401ffe3fdf548399983ead1c4cbac130a901f66",
     "units": "mm",
     "catalog": {
       "sha256": "60b36175bf8c5648d449ffa3d575b472a4444980a3f8a14275f65075b1859137",
@@ -51,7 +51,7 @@
     },
     "builder": {
       "path": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\working_scad.py",
-      "sha256": "2ce5d325967cf6bc25e4098ee7a5074783bf1d102aa90d557623fb5d208addf0",
+      "sha256": "f104481e017df899e8efab55081664bfd3fc8b91fc3d554d1f1797d7f1414f46",
       "function": "get_storage_reel",
       "api": "solidcraft",
       "recipe_source": "working_scad"
@@ -221,7 +221,7 @@
       "components/oobb_overhang/working.py": "8959effff917e46bc704f9cc93fdbc6c9a38bee0c61d22a69ae304c38cb2273f",
       "components/oobb_plate/defaults.yaml": "e97420ae29f674d1d7aa63a5be7c7e11a55d384fccd67b145d99572ed536d170",
       "components/oobb_plate/example.py": "70446a6a30c65e5d96a353763219f1224ac973104400cf1f64c0f90911816a43",
-      "components/oobb_plate/working.py": "fa399479a1f6f4608ecffba3102c9c4d9fdf560da680071b54377140460583b7",
+      "components/oobb_plate/working.py": "7ad4060994371dfeab7f14b9417fe37eaf6ded5dcf33f31ca2a9f64126396ee8",
       "components/oobb_rot/defaults.yaml": "219fe39d9b3bf98e3cd97f1da472a00570b655f90d0f57fb68899d6a27af5975",
       "components/oobb_rot/working.py": "337bd30842b7e2de76e78c220bcf6bc3339f5066b97605a63b2deb7d87f60488",
       "components/oobb_rounded_rectangle_hollow/defaults.yaml": "e26bce52378a7687593839a242bcd1f754a6f33e4ba7b26950d80b0148729e1f",
@@ -308,7 +308,7 @@
       "components/rounded_plate/working.py": "83ec56d7718b87b3768014d9517b635bcb73f3ba0743f90d055420d905599e05",
       "components/rounded_rectangle/__init__.py": "7b1b3c4334459c58bc52ea2d6f5c57fef8031ac9ffec78b21c92a053612c69f8",
       "components/rounded_rectangle/example.py": "c66117c1a59dbb92130337a2c4de3362ed7b3d7e7d621d43d42bdb9b212515c3",
-      "components/rounded_rectangle/working.py": "4ff78a58c34858d68228972324bbae49f9280fdbce875206d47aa7bb69b322c0",
+      "components/rounded_rectangle/working.py": "a28e2c6c2bc8289ddabb8e5eeabc287cf1a1cca89704366833930ec970db1d4f",
       "components/runtime/__init__.py": "84cc42c58a2c7c49ee005d486bfc5933fbb0dd2957143491d0a3d2d91a390eca",
       "components/runtime/working.py": "3dd8e8f7415196931507766695a1ce4f643b61533fbc98d030a2f855545041d7",
       "components/scad_recipe/test_working.py": "d778151426ad498aefd51222d677f3973701f3c285e714317a34536587885fd4",
@@ -376,9 +376,9 @@
         ],
         "volume_mm3": 59060.9380315184
       },
-      "source_step": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\dec6fca7de97\\generated.step",
+      "source_step": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\f344462955be\\generated.step",
       "source_step_sha256": "784bd8108e642c185fed1947024567426b298e2f10b43198ef7a4cfd4734ec5d",
-      "native_stl_evidence": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\dec6fca7de97\\generated.native.stl",
+      "native_stl_evidence": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\f344462955be\\generated.native.stl",
       "linear_deflection_mm": 0.01,
       "angular_deflection_radians": 0.1,
       "volume_error_mm3": 1.900706656233524
@@ -390,12 +390,12 @@
     "status": "not_requested"
   },
   "reference_scad": "not_requested",
-  "build_key": "b9996ec301b59bcf2aebf149dbdf8e4ab7d78b80b1f8611c563342ae22b759ab",
-  "manifest": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\dec6fca7de97\\build_manifest.json",
+  "build_key": "becd5aa83269f03031c11628db27d7ba606285a9785d6ceb597e9f3ac74c3078",
+  "manifest": "C:\\gh\\oomlout_oobb_part_timing_belt_storage_version_5\\build\\solidcraft\\runs\\attempts\\f344462955be\\build_manifest.json",
   "published_files": [
     {
       "file": "3dpr.solidcraft",
-      "sha256": "a5de98c81dbe699ab4b1bc9ce0f9c8cb4e8ce250ac45d30b5d8da3b7e48f810a"
+      "sha256": "4731121d524f31439ac2040b097ca38d231079edc685a5476aa5820f920493cd"
     },
     {
       "file": "3dpr.step",
@@ -411,11 +411,11 @@
     },
     {
       "file": "3dpr_solidcraft_measurements.json",
-      "sha256": "8883b2b93d5c2f1136881107591ecd344933b1d417d36ee40f27d88da441b22c"
+      "sha256": "f3122b2506e80b2a65b118adbeb08388b0f237ed1047223412c5abfdbcbbdf83"
     },
     {
       "file": "3dpr_solidcraft_definition.json",
-      "sha256": "e71adcccabfbb02212b9b9e202ebfcca17f9cd57ab63d25cb0e8e1a954b10539"
+      "sha256": "5c7849426da21c71aaa5d4a0dc592e1660d231f82f1a4cc9621f3ff26870bca2"
     },
     {
       "file": "3dpr_solidcraft_structure.json",

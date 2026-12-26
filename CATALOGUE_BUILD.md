@@ -1,88 +1,31 @@
-# Catalogue build and maintenance
+# Rebuilding the GT2 reel catalogue
 
-The canonical catalogue is `parts/`; each `parts_source/<OOMP ID>/working.yaml`
-supplies its metadata and geometry parameters. The existing project geometry
-functions remain in `working_scad.py`. The refresh preserves the active catalogue,
-including local geometry changes, and never scans archived or legacy folders.
+Use Python 3.12 with [OOBB v5](https://github.com/oomlout/oomlout_oobb_version_5/tree/32c7b75ad43c186c4579453441df98ff9bb18fe9) and [OOMP v5](https://github.com/oomlout/oomlout_oomp_version_5/tree/8e5bd6867dc8c8b3b16f5bf0bb8a824fcc083704) on `PYTHONPATH`. The links identify the revisions used for this build. The normal build skips desktop automation.
 
-## Rebuild
+Install OpenSCAD, Blender, Bambu Studio and the SolidCraft CLI with the project_base helper. Adjust the [SolidCraft configuration](solidcraft/config.json) or set `OOBB_SOLIDCRAFT_ROOT` and `OOBB_SOLIDCRAFT_PYTHON` for your installation. If needed, set `OPENSCAD_EXE`, `BLENDER_EXE` and `BAMBU_STUDIO_EXE`. Install the presentation and verification dependencies in the OOBB environment.
 
-Install `requirements-catalogue.txt` in the project's configured Python environment.
-The existing OOBB library must also be importable. OpenSCAD and Blender are required;
-use `OPENSCAD_EXE` and `BLENDER_EXE` when they are not on PATH. Native projects retain
-their `solidcraft/config.json` helper and Python configuration.
+```powershell
+python -m pip install -r requirements-catalogue.txt
+python -m playwright install chromium
+python action_make_all.py --slice
+python -m pytest -q
+python working_verify.py --browser --scad
+```
 
-Run `python catalogue.py build` (or the project's make-all entry). All active source
-records are merged synchronously, CAD is generated using the project's recipes,
-STLs are exported with checked subprocess results, previews are completed, and only
-then are READMEs/navigation generated and validated. A failed export or render
-fails the build. OpenSCAD STLs remain enabled where they are the production source.
-The timing-belt storage adapter uses its native recipe and avoids duplicate STL export.
+## Choose an entry point
 
-Use `--filter <OOMP-ID-substring>` for a focused build; unchanged parts stay in the
-catalogue. Use `--populate` explicitly to regenerate the source catalogue definitions.
-Use `--native` to additionally run an available native adapter. Legacy Roboclick/
-CorelDraw actions are opt-in with `--legacy-actions`; make-all does not launch desktop
-automation by default. Existing labels and specialised examples are preserved.
+- Edit [one declaration per reel](config/part_details/). Each YAML file holds the dimensions in millimetres, flange roles, print stations, plate numbers, hardware, fit assumptions and illustrated steps.
+- `python action_make_all.py --filter 7_diameter --slice` rebuilds the 104 mm reel in an existing catalogue. A filtered run preserves the combined project. The unfiltered command updates the whole catalogue.
+- `python action_generate_readmes.py` refreshes the catalogue, taxonomy links and paired READMEs using existing assembly and print files. Keep manual text outside the generated markers.
+- `python working_pieces.py`, `python working_3mf.py --slice` and `python working_assembly.py` refresh the physical pieces, print projects and guides from the current native STL files. Run them in that order after materialising changes.
 
-`python catalogue.py render` refreshes previews and docs. `python catalogue.py docs`
-refreshes documentation alone; `python catalogue.py verify` checks coverage, artifact
-hashes, PNGs and generated local links. `python working_navigation.py` is compatible
-with older navigation callers and generates only text.
+## Build stages
 
-## Documentation contract
+1. `working_oomp_populate.py` checks taxonomy IDs and writes `parts_source/<id>/working.yaml`. `working_oomp.py` merges each record into its matching `parts/<id>/` folder. The four original diameters are 6, 7, 9 and 11 OOBB units.
+2. `working_scad.py` supplies the shared recipe. SolidCraft exports printable and nominal CAD, STEP and STL files. The production mesh is `3dpr_solidcraft.stl`. Earlier OpenSCAD meshes are comparison files. Native construction can take several minutes per mode on the larger reels. See `build/solidcraft/runs/latest_run.json` for diagnostics.
+3. `render_parts.py` makes the catalogue sheets. `working_pieces.py` selects each flange at its declared print station, translates it to bed height zero and exports a native STL and self-contained OpenSCAD polyhedron. The editable dimensional recipe stays with the parent design.
+4. `working_3mf.py` preserves the native print orientations and black PLA in slot 1. The 89 and 104 mm reels each use one plate. The 134 and 164 mm reels each require both plates. Check the [plate records](output/main/plates.yaml) after slicing.
+5. `working_fit.py` verifies the two flange faces, four fastener stations, clearances and nominal tip projection. `working_assembly.py` uses those placements for cumulative Blender renders and the OOBB booklet. It uses local [OOMP hardware models](source_file/assembly/provenance.json). Each HTML viewer embeds its own final PDF.
+6. `catalogue.py` and `working_documentation.py` update the canonical and navigation pages. The release check compares physical counts, mesh sources, printer files, slicing results, links and PDF pages. Browser checks require the Playwright Chromium installation above.
 
-Root READMEs contain Summary, Details, Parts, 3D Print and Assembly, one example and a link
-to the first branching discovery category. They do not enumerate every part or
-file. Every part page includes the full OOMP ID, complete YAML details, a preview
-where printable geometry exists, and links to folders. Purchased hardware is labelled
-explicitly and gets no invented mesh. Existing project instructions are retained in
-`PROJECT_GUIDE.md` when present. Text outside generation markers is preserved.
-
-Navigation categories contain README files; printable terminal records contain README.md,
-oomp_id.txt and a byte-identical copy of the canonical native STL. Final selection links go directly to the canonical part folder.
-The generator refuses to silently remove legacy copied assets: archive those first.
-
-## Rendering and validation
-
-The vendored Blender worker uses the OOBB satin-teal, warm-background studio style
-on actual STL geometry, with angled/top views and a measured envelope. It does not
-invent details, alter holes or smooth away geometry. Raw views and logs stay under
-ignored `build/`; final 1600×1000 sheets and a SHA256 manifest are published.
-Cache identity includes geometry, renderer, Blender version, label and sheet code.
-Both ASCII and binary STL are accepted. Purchased hardware records are not rendered.
-
-## Storage and Git history
-
-The initial refresh was explicitly authorised to replace history after verification.
-Verified worktree archives, hash manifests and original Git bundles are retained
-outside this checkout under `C:/gh/_repository_recovery/catalogue_refresh_2026-11-14/`.
-They preserve old navigation-only material and uncommitted work. Ignored build and
-dependency caches are local and excluded from the published tree.
-
-Normal future updates use ordinary commits. Do not reset history on each build.
-Any future reset must preserve current files, all relevant refs, dirty/index changes
-and remote-only work, then validate the final tree. Create a parentless commit from
-that reviewed tree and publish only with an explicit old-remote-SHA lease. Verify an
-independent full clone before expiring old local reflogs or collecting objects.
-Do not claim GitHub server storage is reclaimed simply because its branch changed.
-
-[Refresh record](MAINTENANCE.md)
-
-## Editable P1S printer files
-
-Install the printer-project dependencies with
-`python -m pip install -r components/print_profiles/requirements.txt`.
-After producing the STL files, run `python working_3mf.py --slice`, then run
-`python catalogue.py docs` and `python catalogue.py verify`.
-
-The repository collection is under `output/main/` and individual designs are
-beside the canonical STL at `parts/<full-part-id>/`. Each directory has a `plates.yaml` with
-the source STL hashes, named plates and Bambu Studio results. Every reel has two individually
-selectable halves. Larger reels use two plates; print every plate for a complete reel.
-The native STL bed is at Z = −4.5 mm, so the print writer translates both halves up
-without changing their production orientations. Open the numbered
-3MF that contains the desired plate in Bambu Studio. The normal catalogue build
-regenerates the printer files after mesh export.
-
-[Shared OOBB workflow](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/AGENTS.md)
+The M3 screw length is a design choice based on the modelled seating depth and nut thickness. Allow approximately 1.5 mm of exposed tip on both sides. Trial-fit the hardware and actual belt. Winding, thread fit, print tolerances and usable capacity have not been physically tested.

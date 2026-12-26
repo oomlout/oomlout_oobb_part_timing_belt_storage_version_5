@@ -1,26 +1,28 @@
-project: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 6 Diameter 6 Depth
+project: GT2 storage reel, 89 mm
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 8aa1f917b9c5ed76de7e46dbb55e55ca762e429030bf179e8c2a06c4dbcf077d
+  sha256: 780024ea548b315c992d701fab4c299ef9c9bb73ea5efeccd5436fb53dc211d1
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth
-    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 6 Diameter 6 Depth
+    name: GT2 storage reel, 89 mm
     source_stls:
-    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/3dpr_solidcraft.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/part_1/3dpr.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/part_2/3dpr.stl
     source_sha256:
-    - 0354891420fe6a3f13a13711136e83ac0e6ec6670fef34425fe4d44d4c1ae012
+    - ced99c81578bfc7d39452353bb80c5f8613ca9ae8f9bf62c4023da2154d29e2a
+    - 49a28ec711d0f7c6388a50a40868e26a567ed256b89d1954b62c85f32840ea60
     objects:
-    - name: Reel half 1
+    - name: Lower flange
       filament: 1
-    - name: Reel half 2
+    - name: Upper flange
       filament: 1
     printed_pieces: 2
-    notes: Print both reel halves in the supplied orientation.
+    notes: Print both flanges flat. Use the supplied orientations.
 print_setup:
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
@@ -44,13 +46,13 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 8aa1f917b9c5ed76de7e46dbb55e55ca762e429030bf179e8c2a06c4dbcf077d
-  slicer: Bambu Studio 02.09.02.62
+  sha256: 780024ea548b315c992d701fab4c299ef9c9bb73ea5efeccd5436fb53dc211d1
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3544660
+    gcode_bytes: 3545280
     warnings: ''

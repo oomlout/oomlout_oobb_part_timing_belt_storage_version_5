@@ -4,98 +4,94 @@ max_plates_per_file: 9
 total_plates: 6
 files:
 - file: working.3mf
-  sha256: d72aa93c449f4983b9070c22362e877e132eeae497b3919bbe42643e8b68bf69
+  sha256: a386e2e82c4af821680b2e5e2fbd862aed8eb045ad15f8c98400edac38783bdf
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth
-    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 11 Diameter 6 Depth — plate
-      1 of 2
+    name: GT2 storage reel, 164 mm — plate 1 of 2
     source_stls:
-    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/3dpr_solidcraft.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/part_1/3dpr.stl
     source_sha256:
-    - 3c01cfc2bda7a65b8c47b43dbb1883e00cb03d112ef1696f1b0fe9722bdf01c2
+    - 92d5aa0772cde8038c16c59f7355c998ab83a5627c12cbf899a353ae10b57ec7
     objects:
-    - name: Reel half 1
+    - name: Lower flange
       filament: 1
     printed_pieces: 1
-    notes: Print both reel halves in the supplied orientation. Print every plate for
-      one complete reel.
+    notes: Print both plates for one complete reel.
   - plate: 2
     catalogue_plate: 2
     part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth
-    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 11 Diameter 6 Depth — plate
-      2 of 2
+    name: GT2 storage reel, 164 mm — plate 2 of 2
     source_stls:
-    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/3dpr_solidcraft.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_11_diameter_6_depth/part_2/3dpr.stl
     source_sha256:
-    - 3c01cfc2bda7a65b8c47b43dbb1883e00cb03d112ef1696f1b0fe9722bdf01c2
+    - 51126f1bd98a9d8ca4d0843a6525b2ad2e052d0fb448079a75dae19fb839276a
     objects:
-    - name: Reel half 2
+    - name: Upper flange
       filament: 1
     printed_pieces: 1
-    notes: Print both reel halves in the supplied orientation. Print every plate for
-      one complete reel.
+    notes: Print both plates for one complete reel.
   - plate: 3
     catalogue_plate: 3
     part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth
-    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 6 Diameter 6 Depth
+    name: GT2 storage reel, 89 mm
     source_stls:
-    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/3dpr_solidcraft.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/part_1/3dpr.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/part_2/3dpr.stl
     source_sha256:
-    - 0354891420fe6a3f13a13711136e83ac0e6ec6670fef34425fe4d44d4c1ae012
+    - ced99c81578bfc7d39452353bb80c5f8613ca9ae8f9bf62c4023da2154d29e2a
+    - 49a28ec711d0f7c6388a50a40868e26a567ed256b89d1954b62c85f32840ea60
     objects:
-    - name: Reel half 1
+    - name: Lower flange
       filament: 1
-    - name: Reel half 2
+    - name: Upper flange
       filament: 1
     printed_pieces: 2
-    notes: Print both reel halves in the supplied orientation.
+    notes: Print both flanges flat. Use the supplied orientations.
   - plate: 4
     catalogue_plate: 4
     part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth
-    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 7 Diameter 6 Depth
+    name: GT2 storage reel, 104 mm
     source_stls:
-    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr_solidcraft.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_1/3dpr.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_2/3dpr.stl
     source_sha256:
-    - 65506542e12ae7a664bed1053edab7fd097044e3e8478247133597be28243385
+    - 0f80d841556b744cc0a9d461145c6c79ad594112dcedf02581718f95daebca28
+    - ca182eaa5586cd3cad3af5912021f3f351e6ea9f9d3097c10eb0bfb2a0fd93aa
     objects:
-    - name: Reel half 1
+    - name: Lower flange
       filament: 1
-    - name: Reel half 2
+    - name: Upper flange
       filament: 1
     printed_pieces: 2
-    notes: Print both reel halves in the supplied orientation.
+    notes: Print both flanges flat. Use the supplied orientations.
   - plate: 5
     catalogue_plate: 5
     part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
-    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth — plate
-      1 of 2
+    name: GT2 storage reel, 134 mm — plate 1 of 2
     source_stls:
-    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/3dpr_solidcraft.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/part_1/3dpr.stl
     source_sha256:
-    - 450bfa8b7c2c291ec6d7f4ad2eba4140f537fdba3001ad8448f97e70a1833c3e
+    - c04bc2f93b8275424fd448b76f663a423da83454e3e2f3053ee46054f8aa2bbc
     objects:
-    - name: Reel half 1
+    - name: Lower flange
       filament: 1
     printed_pieces: 1
-    notes: Print both reel halves in the supplied orientation. Print every plate for
-      one complete reel.
+    notes: Print both plates for one complete reel.
   - plate: 6
     catalogue_plate: 6
     part_id: oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth
-    name: Oobb Part Timing Belt Storage Reel Gt2 Belt Size 9 Diameter 6 Depth — plate
-      2 of 2
+    name: GT2 storage reel, 134 mm — plate 2 of 2
     source_stls:
-    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/3dpr_solidcraft.stl
+    - parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/part_2/3dpr.stl
     source_sha256:
-    - 450bfa8b7c2c291ec6d7f4ad2eba4140f537fdba3001ad8448f97e70a1833c3e
+    - e6b8482369e5c3574183304166e69b2b3b8d79278167422be6559cb9a052bfa4
     objects:
-    - name: Reel half 2
+    - name: Upper flange
       filament: 1
     printed_pieces: 1
-    notes: Print both reel halves in the supplied orientation. Print every plate for
-      one complete reel.
+    notes: Print both plates for one complete reel.
 makerworld:
   design_type: Original
   model_name: OOBB timing-belt storage
@@ -125,53 +121,52 @@ format: oobb-print-projects-v1
 scope: catalogue
 template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
-description: 3D-printable two-piece storage reels for timing belts, organised by belt
-  size and reel diameter. The native SolidCraft files provide the print geometry;
-  earlier OpenSCAD meshes are retained for comparison.
+description: Store GT2 timing belts on a two-piece printed reel. Choose an outside
+  diameter from 89 to 164 mm.
 slice_validation:
 - file: working.3mf
-  sha256: d72aa93c449f4983b9070c22362e877e132eeae497b3919bbe42643e8b68bf69
-  slicer: Bambu Studio 02.09.02.62
+  sha256: a386e2e82c4af821680b2e5e2fbd862aed8eb045ad15f8c98400edac38783bdf
+  slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2549635
+    gcode_bytes: 2549116
     warnings: ''
   - plate: 2
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3824539
+    gcode_bytes: 3824490
     warnings: ''
   - plate: 3
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 3544950
+    gcode_bytes: 3545083
     warnings: ''
   - plate: 4
     objects: 2
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 4453248
+    gcode_bytes: 4453913
     warnings: ''
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 1701642
+    gcode_bytes: 1701741
     warnings: ''
   - plate: 6
     objects: 1
     filament_changes: 0
     filament_slots:
     - 1
-    gcode_bytes: 2441335
+    gcode_bytes: 2441334
     warnings: ''

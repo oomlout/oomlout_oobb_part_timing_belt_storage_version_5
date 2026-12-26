@@ -300,7 +300,12 @@ def get_storage_reel(thing, **kwargs):
     depth = kwargs.get("depth", 3)
     pos = kwargs.get("pos", [0, 0, 0])
     rot = kwargs.get("rot", [0, 0, 0])
-    depth_side = 1.5
+    depth_side = kwargs.get('depth_side', 1.5)
+    hub_diameter = kwargs.get('hub_diameter', 45)
+    fastener_pitch = kwargs.get('fastener_pitch', 15)
+    # Dimensions above belong to the reel, not to individual OOBB primitives.
+    for field in ('depth_side', 'hub_diameter', 'fastener_pitch', 'printed_pieces'):
+        kwargs.pop(field, None)
     depth_total = depth_side*2 + depth
     diameter_mm = (diameter * 15)-1
 
@@ -331,7 +336,7 @@ def get_storage_reel(thing, **kwargs):
         p3["type"] = "positive"
         p3["shape"] = "oobb_cylinder"
         p3["depth"] = depth        
-        p3["radius"] = 3 * 15 / 2
+        p3["radius"] = hub_diameter / 2
         p3.pop("diameter", None)
         pos1 = copy.deepcopy(pos)
         pos1[2] += 0#depth_side/2
@@ -373,8 +378,8 @@ def get_storage_reel(thing, **kwargs):
             oobb.append_full(thing, **p3)
 
     #add screw    
-        shift_x = 7.5   
-        shift_y = 7.5
+        shift_x = fastener_pitch / 2
+        shift_y = fastener_pitch / 2
         deets = []
         deets.append([shift_x, shift_y, 0,0])
         deets.append([-shift_x, -shift_y, 0,0])

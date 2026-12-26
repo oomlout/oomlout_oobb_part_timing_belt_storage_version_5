@@ -1,0 +1,18 @@
+[
+  {
+    "id": "hardware_nut_m3",
+    "repo": "oomp_hardware_bolt_version_5",
+    "file": "hardware_nut_m3.glb",
+    "sha256": "7a40e6c0fa302c1c32f53b57d4e5a3c189cd1f3d0ac011b61827077558fcfdf9",
+    "source": "parts/hardware_nut_m3/three_d_model/model_display.glb",
+    "revision": "579e4fe20b197dc501669f77a2bb3c4fe687ffaa"
+  },
+  {
+    "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length",
+    "repo": "oomp_hardware_screw_version_5",
+    "file": "hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length.glb",
+    "sha256": "5dca7fefcac46ca42679a871336ed5bcb3507a1675c83776be5b141c5ea479f8",
+    "source": "parts/hardware_screw_countersunk_hex_head_black_m3_diameter_10_mm_length/three_d_model/model_display.glb",
+    "revision": "cba2473b02256e729036d76c8e88e193b1c0158c"
+  }
+]
