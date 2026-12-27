@@ -48,13 +48,17 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check both flanges against fit_checks.json. The screw and nut faces alternate diagonally. Verify the belt gap with your stock.
+**Check the result** — Check both flanges against fit_checks.json. The screw and nut faces alternate diagonally. Verify the belt gap with your stock. The hub is 45 mm across and the nominal gap is 6 mm. Leave clearance for the ends of the four countersunk screws.
 
 [Layout SCAD](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr.scad) · [Layout STL](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr.stl) · [Native print mesh](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr_solidcraft.stl) · [Printer project](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/working.3mf) · [Plate assignments](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/plates.yaml) · [Assembly PDF](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/assembly_instructions.pdf) · [First of 2 indexed pieces](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 Edit the [source declaration](config/part_details). Run `python action_make_all.py --slice` at the root in the configured OOBB environment.

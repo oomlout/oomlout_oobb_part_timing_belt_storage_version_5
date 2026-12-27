@@ -2,6 +2,10 @@
 # GT2 storage reel, 104 mm
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Print layout](3dpr.stl)
+
+**Before you print** — The hub is 45 mm across and the nominal gap is 6 mm. Leave clearance for the ends of the four countersunk screws.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

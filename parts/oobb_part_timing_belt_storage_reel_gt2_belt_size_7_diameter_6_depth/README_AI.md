@@ -48,7 +48,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check both flanges against fit_checks.json. The screw and nut faces alternate diagonally. Verify the belt gap with your stock.
+**Check the result** — Check both flanges against fit_checks.json. The screw and nut faces alternate diagonally. Verify the belt gap with your stock. The hub is 45 mm across and the nominal gap is 6 mm. Leave clearance for the ends of the four countersunk screws.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Native print mesh](3dpr_solidcraft.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 2 indexed pieces](part_1/)
 <!-- workshop:end -->
