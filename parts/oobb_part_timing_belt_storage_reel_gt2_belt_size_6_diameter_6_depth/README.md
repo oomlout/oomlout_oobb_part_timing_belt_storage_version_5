@@ -2,14 +2,14 @@
 # GT2 storage reel, 89 mm
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_timing_belt_storage_version_5/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Native STL](3dpr_solidcraft.stl) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
 AI-generated images and instructions. Errors possible.
 
-[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_timing_belt_storage_version_5/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Offline HTML](assembly/assembly_instructions.html) · [Print project](working.3mf) · [Parts CSV](assembly/parts.csv)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_timing_belt_storage_version_5/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Offline HTML](https://oomlout.github.io/oomlout_oobb_part_timing_belt_storage_version_5/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_6_diameter_6_depth/assembly/assembly_instructions.html) · [Print project](working.3mf) · [Parts CSV](assembly/parts.csv)
 
 [<img src="assembly/assembled.png" width="480" alt="Assembled reel">](assembly/assembled.png)
 
