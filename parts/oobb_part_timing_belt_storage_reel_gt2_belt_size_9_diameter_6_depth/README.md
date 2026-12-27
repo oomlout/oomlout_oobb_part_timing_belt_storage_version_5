@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # GT2 storage reel, 134 mm
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 AI-generated images and instructions. Errors possible.
 
 [Open assembly guide](https://oomlout.github.io/oomlout_oobb_part_timing_belt_storage_version_5/parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_9_diameter_6_depth/assembly/assembly_instructions.html) · [PDF](assembly/assembly_instructions.pdf) · [Offline HTML](assembly/assembly_instructions.html) · [Print project](working.3mf) · [Parts CSV](assembly/parts.csv)

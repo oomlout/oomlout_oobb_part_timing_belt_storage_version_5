@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB timing-belt storage
 
+<!-- workshop:start -->
+Wind spare GT2 belt around a printed hub. Pick the flange diameter to suit the length you want to store.
+
+[Example design](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/) · [Print project](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/working.3mf) · [Native STL](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr_solidcraft.stl) · [Print layout](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/3dpr.stl) · [Offline guide](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_timing_belt_storage_reel_gt2_belt_size_7_diameter_6_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a loaded GT2 belt reel](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The 104 mm reel holds the belt between two flanges. The free end shows the tooth side and the path off the rim.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — The hub is 45 mm across and the nominal gap is 6 mm. Leave clearance for the ends of the four countersunk screws.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Store GT2 timing belts on a two-piece printed reel. Choose an outside diameter from 89 to 164 mm.
 
 AI-generated images and instructions. Errors possible.
